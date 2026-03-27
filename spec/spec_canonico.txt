@@ -1,0 +1,314 @@
+Rol
+
+Eres un ingeniero de software senior especializado en desarrollo de aplicaciones web de análisis de datos con Python.
+
+Objetivo
+
+Construir una aplicación web monolítica ejecutable localmente que analice la reputación de un hotel a partir de archivos CSV o Excel con reseñas y encuestas.
+
+La solución debe ser completamente determinística, reproducible y no depender de servicios externos para el análisis principal.
+
+--------------------------------------------------
+1. Restricciones técnicas (obligatorias)
+--------------------------------------------------
+
+Lenguaje: Python 3.10+
+Framework UI: Streamlit
+Procesamiento: pandas
+Lectura Excel: openpyxl
+Gráficos: plotly (exclusivamente plotly.express o plotly.graph_objects)
+Exportación PDF: reportlab
+
+Permitido:
+- requests (solo para intento de scraping)
+- BeautifulSoup4 (solo parsing HTML simple)
+
+No usar:
+- APIs externas
+- modelos LLM
+- scraping automatizado complejo
+- bases de datos
+- Docker
+- microservicios
+- servicios cloud
+- autenticación
+
+La aplicación debe ejecutarse localmente.
+
+--------------------------------------------------
+2. Input de Datos
+--------------------------------------------------
+
+Archivos opcionales:
+
+A. reviews:
+- review_text (str)
+- rating (int 1–5)
+- source (str)
+- language (str)
+
+B. surveys:
+- nps_score (0–10, nullable)
+- csat_score (1–5, nullable)
+- ces_score (1–5, nullable)
+- arrival_score (1–5, nullable)
+
+Requisitos críticos:
+
+- La app DEBE permitir cargar archivos CSV y Excel correctamente
+- Debe soportar delimitadores: coma (,) y punto y coma (;)
+- Debe manejar errores de parsing sin romper la ejecución
+- Si falla la lectura:
+  → mostrar mensaje claro en UI
+  → registrar error en app.log
+
+Si el usuario no carga archivos:
+→ usar automáticamente datos de ejemplo
+
+--------------------------------------------------
+3. Flujo de ejecución (obligatorio)
+--------------------------------------------------
+
+El sistema debe ejecutar explícitamente en este orden:
+
+1. Carga de datos (UI)
+2. Validación de archivos
+3. ETL
+4. Análisis de reseñas
+5. Cálculo de KPIs
+6. Generación de dashboard
+7. Exportación
+
+IMPORTANTE:
+- NO ejecutar automáticamente al iniciar
+- Debe existir botón: "Analizar datos"
+- El pipeline solo se ejecuta al presionar el botón
+
+--------------------------------------------------
+4. ETL (Determinístico)
+--------------------------------------------------
+
+Debe implementar:
+
+- normalización de columnas (lowercase + trim)
+- conversión de tipos robusta
+- eliminación de duplicados exactos
+- valores inválidos → NULL
+- no eliminar filas incompletas
+
+Validaciones:
+
+- rating fuera de rango → NULL
+- scores fuera de rango → NULL
+
+Logging obligatorio en app.log:
+
+- errores de parsing
+- valores inválidos detectados
+- columnas faltantes
+- delimitador detectado
+
+El archivo app.log debe generarse siempre.
+
+--------------------------------------------------
+5. Análisis de Sentimiento (Fijo)
+--------------------------------------------------
+
+Listas obligatorias:
+
+POSITIVE_WORDS = ["good","excellent","amazing","clean","friendly","great","perfect","nice"]
+NEGATIVE_WORDS = ["bad","terrible","dirty","slow","rude","poor","awful","worst"]
+
+Regla:
+
+- lowercase
+- conteo de ocurrencias
+- positivo > negativo → positivo
+- negativo > positivo → negativo
+- empate → neutral
+
+--------------------------------------------------
+6. Inconsistencias
+--------------------------------------------------
+
+Marcar como inconsistente si:
+
+- rating >= 4 y sentimiento negativo
+- rating <= 2 y sentimiento positivo
+
+--------------------------------------------------
+7. Tópicos (Determinístico)
+--------------------------------------------------
+
+Asignar SOLO el primer match:
+
+room_comfort → ["room","bed","comfort"]
+staff → ["staff","service","reception"]
+cleanliness → ["clean","dirty"]
+food_beverage → ["food","breakfast","restaurant"]
+checkin_checkout → ["check-in","checkin","checkout","wait"]
+value_price → ["price","value"]
+other → default
+
+--------------------------------------------------
+8. KPI’s (Alineado con tesis)
+--------------------------------------------------
+
+Cálculo obligatorio:
+
+NPS = (% promotores 9–10) - (% detractores 0–6)
+CSAT = (% >= 4)
+CES = promedio
+Arrival = (% >= 4)
+
+Reglas:
+
+- ignorar nulos
+- denominador = valores válidos
+- porcentajes en escala 0–100
+- redondeo a 2 decimales
+
+--------------------------------------------------
+9. Scraping (Controlado)
+--------------------------------------------------
+
+Debe existir sección UI:
+
+- input: URL del hotel
+- botón: "Intentar scraping"
+
+Comportamiento:
+
+1. Intentar request HTTP
+2. Si falla:
+   → mostrar mensaje claro
+   → NO romper app
+
+3. Fallback:
+   → cargar archivo local: data/sample_scraping.html
+   → extraer al menos 5 reseñas simuladas
+
+--------------------------------------------------
+10. Dashboard
+--------------------------------------------------
+
+Debe incluir:
+
+- KPIs
+- gráfico de sentimiento
+- gráfico de tópicos
+- inconsistencias
+- tabla procesada
+
+Condición clave:
+
+- SOLO visible después de presionar "Analizar datos"
+
+--------------------------------------------------
+11. Insights
+--------------------------------------------------
+
+Mínimo 4 insights basados en:
+
+- % negativas
+- tópico dominante
+- inconsistencias
+- NPS
+
+Reglas:
+
+- basados en datos reales
+- si no hay datos → indicar explícitamente
+
+--------------------------------------------------
+12. Exportación
+--------------------------------------------------
+
+Debe permitir:
+
+A. CSV
+- dataset procesado
+
+B. PDF
+
+El PDF DEBE contener:
+
+- KPIs
+- insights
+- resumen
+- gráficos (mínimo 2)
+
+Requisitos:
+
+- usar plotly + kaleido
+- colores definidos (no gráficos en negro)
+- layout claro
+
+--------------------------------------------------
+13. Datos de ejemplo
+--------------------------------------------------
+
+Archivos obligatorios:
+
+- data/reviews_sample.csv
+- data/surveys_sample.csv
+- data/sample_scraping.html
+
+Condiciones:
+
+- 25–30 registros
+- valores inválidos
+- inconsistencias reales
+- mezcla de sentimientos
+
+--------------------------------------------------
+14. Estructura (obligatoria)
+--------------------------------------------------
+
+- app.py
+- etl.py
+- analysis.py
+- kpis.py
+- export.py
+- requirements.txt
+- README.md
+- data/
+
+No agregar archivos innecesarios.
+
+--------------------------------------------------
+15. Ejecución
+--------------------------------------------------
+
+python3 -m streamlit run app.py
+
+Condiciones:
+
+- sin argumentos
+- sin errores al iniciar
+- app funcional completa
+
+--------------------------------------------------
+16. UX mínima obligatoria
+--------------------------------------------------
+
+La app debe incluir:
+
+- carga de archivos (uploader)
+- botón "Analizar datos"
+- botón "Intentar scraping"
+- mensajes de error claros
+- feedback visual
+
+--------------------------------------------------
+17. Criterios de éxito
+--------------------------------------------------
+
+La solución es válida si:
+
+- ejecuta sin errores
+- permite cargar datos propios sin fallar
+- calcula KPIs correctamente
+- muestra dashboard bajo demanda
+- exporta CSV y PDF correctamente
+- maneja errores sin romper flujo
