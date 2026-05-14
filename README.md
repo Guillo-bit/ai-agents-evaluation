@@ -51,3 +51,19 @@ En este proyecto se implementó un flujo de trabajo que automatiza la creación 
 **Autor:** Alexis Guillermo Tapia Buenaño  
 **Director:** Daniel Riofrío, PhD.  
 **Institución:** Universidad San Francisco de Quito (USFQ)
+
+## Metodología Experimental y Métricas
+
+La evaluación se basa en el **Confidence Score (CS)**, una métrica compuesta diseñada para este estudio que pondera cuatro dimensiones clave del software generado:
+
+1. **Funcionalidad (F - 40%):** Tasa de éxito en pruebas de compilación, importación y ejecución de lógica básica.
+2. **Calidad de Código (Q - 25%):** Evaluación estática mediante *Pylint* (estilo y mantenibilidad) y penalizaciones por vulnerabilidades detectadas por *Bandit*.
+3. **Resiliencia (R - 20%):** Capacidad del agente para realizar "self-repair" tras errores de ejecución y recuperaciones exitosas documentadas en logs.
+4. **Eficiencia (E - 15%):** Ratio entre la calidad obtenida y el consumo de recursos (tokens/duración), normalizado logarítmicamente.
+
+### Procedimiento de Ejecución
+El pipeline sigue un flujo determinista:
+- **Fase de Preparación:** Limpieza de entorno y carga de SPEC 2.0.
+- **Fase de Generación:** Ejecución de 10 iteraciones por cada combinación (Agente x Estrategia).
+- **Fase de Auditoría:** Ejecución secuencial de los scripts en `/utils` para procesar los resultados de las 40 apps.
+- **Fase de Consolidación:** Generación del `master_consolidado.csv` para el análisis estadístico final.
