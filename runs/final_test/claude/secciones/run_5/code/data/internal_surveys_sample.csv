@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-001,2024-01-01,9,5,5,"Me sentí muy bien atendido desde que llegué, excelente equipo."
+ENC-002,2024-01-04,10,4,5,La limpieza de la habitación fue impecable todos los días.
+ENC-003,2024-01-07,9,4,4,"La comida del hotel es deliciosa, especialmente la cena buffet."
+ENC-004,2024-02-10,10,5,5,El proceso de llegada fue eficiente y el personal muy cordial.
+ENC-005,2024-02-13,9,4,5,Las instalaciones deportivas están en perfecto estado.
+ENC-006,2024-03-16,9,5,5,Muy satisfecho con la relación calidad-precio del hotel.
+ENC-007,2024-03-19,10,4,5,El personal de housekeeping fue excepcional y discreto.
+ENC-008,2024-04-22,9,4,5,El desayuno tiene opciones para todos los gustos y dietas.
+ENC-009,2024-04-25,10,5,5,Las áreas de recreación infantil son seguras y divertidas.
+ENC-010,2024-05-03,9,4,5,El servicio de conserjería nos organizó tours maravillosos.
+ENC-011,2024-05-28,0,1,1,El aire acondicionado hacía un ruido insoportable toda la noche.
+ENC-012,2024-06-06,1,1,2,La comida del all-inclusive es repetitiva y de baja calidad.
+ENC-013,2024-06-09,4,1,2,El personal de limpieza nunca vino a hacer la habitación.
+ENC-014,2024-07-12,3,2,2,"El check-in tardó una eternidad, mala organización."
+ENC-015,2024-07-15,4,1,1,Las instalaciones de la piscina están en mal estado.
+ENC-016,2024-08-18,5,2,2,"El precio no se justifica con lo que ofrecen, muy caro."
+ENC-017,2024-08-21,7,3,3,"El hotel está bien en general, aunque hay margen de mejora."
+ENC-018,2024-09-24,8,3,3,"Servicio estándar, nada que destacar ni que criticar."
+ENC-019,2024-09-27,8,3,3,"La experiencia fue normal, sin sorpresas positivas ni negativas."
+ENC-020,2024-10-02,7,3,3,Instalaciones funcionales aunque algo antiguas.
+ENC-021,2024-10-05,10,5,5,"Terrible experiencia, el peor hotel en años."
+ENC-022,2024-11-08,2,1,1,"Maravilloso en todos los sentidos, perfecto."
+ENC-023,2024-11-11,9,5,5,"No volvería nunca, servicio deplorable."
+ENC-024,2024-12-14,7,3,4,"El hotel está bien en general, aunque hay margen de mejora."
+ENC-025,2024-12-17,8,3,3,"Servicio estándar, nada que destacar ni que criticar."

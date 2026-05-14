@@ -1,0 +1,17 @@
+************* Module app
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:92:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:84:0: R1711: Useless return at end of function or method (useless-return)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:176:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:219:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:254:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:268:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:326:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:340:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:408:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:480:0: R0914: Too many local variables (18/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:538:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_3/code/app.py:573:11: W0718: Catching too general exception Exception (broad-exception-caught)
+
+------------------------------------------------------------------
+Your code has been rated at 9.63/10 (previous run: 9.10/10, +0.52)
+

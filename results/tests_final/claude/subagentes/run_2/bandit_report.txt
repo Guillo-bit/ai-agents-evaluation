@@ -1,0 +1,211 @@
+Run started:2026-05-09 21:54:46.495644+00:00
+
+Test results:
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:68:47
+67	    base_date = datetime(2024, 1, 15)
+68	    dates = sorted([base_date + timedelta(days=random.randint(0, 150)) for _ in range(25)])
+69	
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:73:25
+72	        if i < 10:
+73	            comentario = random.choice(comentarios_positivos)
+74	            calificacion = random.choice([4, 5])
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:74:27
+73	            comentario = random.choice(comentarios_positivos)
+74	            calificacion = random.choice([4, 5])
+75	        elif i < 18:
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:76:25
+75	        elif i < 18:
+76	            comentario = random.choice(comentarios_negativos)
+77	            calificacion = random.choice([1, 2])
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:77:27
+76	            comentario = random.choice(comentarios_negativos)
+77	            calificacion = random.choice([1, 2])
+78	        elif i < 22:
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:79:25
+78	        elif i < 22:
+79	            comentario = random.choice(comentarios_neutrales)
+80	            calificacion = 3
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:94:22
+93	        records.append({
+94	            "Fuente": random.choice(fuentes),
+95	            "Autor": autores[i],
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:146:47
+145	    base_date = datetime(2024, 1, 15)
+146	    dates = sorted([base_date + timedelta(days=random.randint(0, 150)) for _ in range(25)])
+147	
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:151:25
+150	        if i < 10:
+151	            comentario = random.choice(comentarios_positivos)
+152	            nps = random.choice([9, 10])
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:152:18
+151	            comentario = random.choice(comentarios_positivos)
+152	            nps = random.choice([9, 10])
+153	            csat = random.choice([4, 5])
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:153:19
+152	            nps = random.choice([9, 10])
+153	            csat = random.choice([4, 5])
+154	            llegada = random.choice([4, 5])
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:154:22
+153	            csat = random.choice([4, 5])
+154	            llegada = random.choice([4, 5])
+155	        elif i < 18:
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:156:25
+155	        elif i < 18:
+156	            comentario = random.choice(comentarios_negativos)
+157	            nps = random.choice([0, 1, 2, 3, 4, 5, 6])
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:157:18
+156	            comentario = random.choice(comentarios_negativos)
+157	            nps = random.choice([0, 1, 2, 3, 4, 5, 6])
+158	            csat = random.choice([1, 2])
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:158:19
+157	            nps = random.choice([0, 1, 2, 3, 4, 5, 6])
+158	            csat = random.choice([1, 2])
+159	            llegada = random.choice([1, 2])
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:159:22
+158	            csat = random.choice([1, 2])
+159	            llegada = random.choice([1, 2])
+160	        elif i < 22:
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:161:25
+160	        elif i < 22:
+161	            comentario = random.choice(comentarios_neutrales)
+162	            nps = random.choice([7, 8])
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/data_generator.py:162:18
+161	            comentario = random.choice(comentarios_neutrales)
+162	            nps = random.choice([7, 8])
+163	            csat = 3
+
+--------------------------------------------------
+>> Issue: [B324:hashlib] Use of weak MD5 hash for security. Consider usedforsecurity=False
+   Severity: High   Confidence: High
+   CWE: CWE-327 (https://cwe.mitre.org/data/definitions/327.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_2/code/database.py:63:11
+62	    raw = f"{text}{date}"
+63	    return hashlib.md5(raw.encode('utf-8')).hexdigest()
+64	
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 1570
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 18
+		Medium: 0
+		High: 1
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 19
+Files skipped (0):

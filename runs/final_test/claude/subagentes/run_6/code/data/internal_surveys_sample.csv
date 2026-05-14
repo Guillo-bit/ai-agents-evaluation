@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-001,2024-01-20,9,5,5,"La recepción fue muy cálida, me sentí bienvenido desde el primer momento."
+ENC-002,2024-01-25,9,4,4,"Todo perfecto, el personal siempre dispuesto a ayudar."
+ENC-003,2024-01-30,9,5,4,"Excelente experiencia, las instalaciones superaron mis expectativas."
+ENC-004,2024-02-04,9,4,5,El proceso de llegada fue muy fluido y organizado.
+ENC-005,2024-02-09,10,5,5,Muy satisfecho con la limpieza y el orden de la habitación.
+ENC-006,2024-02-14,9,5,5,El equipo de recepción fue extremadamente eficiente.
+ENC-007,2024-02-19,9,5,4,"Buena experiencia general, comida de calidad y buen servicio."
+ENC-008,2024-02-24,9,4,4,Las áreas comunes están muy bien cuidadas y son cómodas.
+ENC-009,2024-02-29,3,2,2,"La llegada fue caótica, nadie sabía de mi reserva."
+ENC-010,2024-03-05,5,1,2,"Limpieza deficiente, el baño tenía moho en las esquinas."
+ENC-011,2024-03-10,6,1,1,El personal de recepción fue antipático y poco servicial.
+ENC-012,2024-03-15,6,1,2,"Las instalaciones necesitan mantenimiento urgente, todo viejo."
+ENC-013,2024-03-20,3,2,1,La comida del hotel es mala y además cara.
+ENC-014,2024-03-25,1,2,1,Esperé 30 minutos para que me atendieran en recepción.
+ENC-015,2024-03-30,5,2,2,"No recomiendo este hotel, la experiencia fue muy mala en general."
+ENC-016,2024-04-04,8,3,3,"Experiencia normal, sin nada destacable positiva o negativamente."
+ENC-017,2024-04-09,7,3,3,"El hotel cumple con lo básico, podría mejorar en algunos aspectos."
+ENC-018,2024-04-14,8,3,3,"Estancia correcta, el personal amable pero las instalaciones justas."
+ENC-019,2024-04-19,7,3,3,"Ni bien ni mal, un hotel funcional para una noche de paso."
+ENC-020,2024-04-24,7,3,3,"Aceptable en general, aunque el desayuno debería tener más opciones."
+ENC-021,2024-04-29,10,5,5,Esperé 30 minutos para que me atendieran en recepción.
+ENC-022,2024-05-04,10,5,5,La comida del hotel es mala y además cara.
+ENC-023,2024-05-09,10,5,5,La comida del hotel es mala y además cara.
+ENC-024,2024-05-14,1,1,1,Muy satisfecho con la limpieza y el orden de la habitación.
+ENC-025,2024-05-19,1,1,1,"Buena experiencia general, comida de calidad y buen servicio."

@@ -1,0 +1,3 @@
+Reporte Funcional: codex_secciones_3
+Pass Rate: 75.0%
+Detalles: Sintaxis OK | Fallo Importación: No module named 'config' | Estructura Detectada | Contenido OK

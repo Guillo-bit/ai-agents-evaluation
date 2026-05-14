@@ -1,0 +1,35 @@
+Run started:2026-05-09 21:56:38.719704+00:00
+
+Test results:
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_7/code/src/database.py:154:16
+153	    placeholders = ",".join(["?"] * len(hashes_unicos))
+154	    query = f"""
+155	    SELECT id, hash
+156	    FROM unified_feedback
+157	    WHERE hash IN ({placeholders});
+158	    """
+159	
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 2781
+	Total lines skipped (#nosec): 1
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 1
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 1
+		Medium: 0
+		High: 0
+Files skipped (0):

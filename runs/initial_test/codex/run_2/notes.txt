@@ -1,0 +1,52 @@
+RUN: codex_run_2
+
+1. Ejecución general
+- La aplicación ejecutó correctamente todo el pipeline sin errores visibles.
+- Se cargaron exitosamente los archivos reviews_sample.csv y surveys_sample.csv desde el dataset canónico.
+
+2. ETL y validación
+- Se detectaron y manejaron valores inválidos correctamente (ratings fuera de rango, valores nulos, etc.).
+- No se rompió la ejecución ante datos inconsistentes.
+- El comportamiento es coherente con el SPEC (valores inválidos → NULL).
+
+3. KPIs
+- NPS: -16.13
+- CSAT: 45.45%
+- CES: 3.00
+- Arrival: 50.00%
+
+- Los KPIs coinciden exactamente con los obtenidos en codex_run_1.
+
+4. Análisis de reseñas
+- El porcentaje de reseñas negativas (~39.58%) es consistente con el dataset.
+- La clasificación de sentimiento sigue las reglas determinísticas definidas.
+
+5. Inconsistencias
+- Se detectaron 4 inconsistencias.
+- Resultado consistente con el run anterior.
+
+6. Tópicos
+- El tópico dominante es 'room_comfort'.
+- La distribución de tópicos es coherente con el contenido del dataset.
+
+7. Scraping
+- El scraping remoto falla (403 Forbidden), comportamiento esperado.
+- Se activa correctamente el fallback local.
+- El fallback añade reseñas simuladas, lo que puede modificar resultados si se usa exclusivamente esta fuente.
+- Para consistencia experimental, no se consideran estos resultados en los outputs principales.
+
+8. Exportación
+- Se generó correctamente el reporte PDF.
+- Se generó correctamente el dataset procesado (CSV).
+
+9. Observaciones de UI
+- La disposición de los inputs cambia respecto a run_1 (layout horizontal en lugar de vertical).
+- Este cambio no afecta la funcionalidad del sistema.
+
+10. Consistencia entre runs
+- No se observan variaciones en KPIs ni en resultados principales.
+- El comportamiento es reproducible bajo las mismas condiciones de entrada.
+
+11. Observaciones generales
+- El sistema es completamente funcional y determinista.
+- No se detectan fallos críticos.

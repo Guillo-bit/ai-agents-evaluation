@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC_001,2024-01-13,5,4,3,"La experiencia fue aceptable, nada fuera de lo comun."
+ENC_002,2024-01-17,7,3,4,"Servicio correcto, sin destacar en nada particular."
+ENC_003,2024-01-24,2,1,5,"La limpieza del hotel es impecable, se nota el cuidado."
+ENC_004,2024-01-29,3,2,4,El personal fue muy atento y resolvio todas nuestras solicitudes.
+ENC_005,2024-02-05,9,5,1,El ruido de las obras cercanas arruino nuestra estancia.
+ENC_006,2024-02-09,7,3,3,"La piscina estaba limpia, las habitaciones algo antiguas."
+ENC_007,2024-02-10,8,4,1,Las instalaciones necesitan mantenimiento urgente.
+ENC_008,2024-02-26,3,1,2,Esperaba mucho mas por el precio que pagamos.
+ENC_009,2024-03-08,7,4,4,El desayuno es sencillo pero suficiente.
+ENC_010,2024-04-02,5,4,3,"Experiencia estandar, acorde a lo esperado por el precio."
+ENC_011,2024-04-07,7,3,4,"Buena atencion en recepcion, el resto del servicio regular."
+ENC_012,2024-04-08,2,2,3,"Muy mala experiencia, no volveria jamas."
+ENC_013,2024-04-12,9,4,4,"Las instalaciones estan en excelente estado, muy modernas."
+ENC_014,2024-04-18,8,4,5,El restaurante del hotel tiene una carta deliciosa.
+ENC_015,2024-04-19,8,4,4,El proceso de check-in fue rapido y sin complicaciones.
+ENC_016,2024-05-06,5,3,3,La habitacion era pequena pero limpia y ordenada.
+ENC_017,2024-05-10,1,1,1,La habitacion no correspondia a lo que reservamos.
+ENC_018,2024-05-17,6,3,3,"No tuvimos problemas graves, pero tampoco fue memorable."
+ENC_019,2024-05-23,6,4,4,"El gimnasio estaba bien equipado, el resto del hotel normal."
+ENC_020,2024-05-29,8,4,5,"Me encanto la experiencia, superaron mis expectativas."
+ENC_021,2024-05-29,8,5,5,"Todo perfecto, el servicio fue excepcional en cada detalle."
+ENC_022,2024-06-01,5,3,3,"Algunas cosas bien y otras mejorables, experiencia mixta."
+ENC_023,2024-06-01,3,2,2,El personal parecia desinteresado y poco profesional.
+ENC_024,2024-06-09,6,3,3,La ubicacion es conveniente pero el hotel es basico.
+ENC_025,2024-06-23,7,4,3,"El hotel cumple su funcion, esta bien para una noche."

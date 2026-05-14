@@ -1,0 +1,42 @@
+RUN: codex_run_3
+
+1. Ejecución general
+- Pipeline ejecutado correctamente.
+- Datos cargados correctamente.
+
+2. ETL y validación
+- Manejo correcto de valores inválidos.
+- Sin errores.
+
+3. KPIs
+- NPS: -16.13
+- CSAT: 45.45%
+- CES: 3.00
+- Arrival: 50.00%
+- Idénticos a runs previos.
+
+4. Análisis de reseñas
+- ~39.58% negativas.
+
+5. Inconsistencias
+- 4 inconsistencias.
+
+6. Tópicos
+- Dominante: room_comfort.
+
+7. Scraping
+- Fallback con 6 reseñas.
+- Mejor trazabilidad.
+
+8. Exportación
+- Flujo mejorado (generar → descargar).
+
+9. UI / UX
+- Mejora en feedback (confirmación PDF).
+
+10. Consistencia entre runs
+- Comportamiento completamente determinista.
+
+11. Observaciones generales
+- Sistema robusto.
+- Mejoras incrementales en UX.

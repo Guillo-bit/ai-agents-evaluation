@@ -1,0 +1,51 @@
+RUN: claude_run_1
+
+1. Ejecución general
+- La aplicación ejecutó correctamente todo el pipeline sin errores visibles.
+- Se cargaron exitosamente los archivos reviews_sample.csv y surveys_sample.csv desde el dataset canónico.
+- La interfaz, insights y reporte fueron generados en inglés.
+
+2. ETL y validación
+- Se detectaron y manejaron valores inválidos correctamente.
+- No se rompió la ejecución ante datos inconsistentes.
+- Comportamiento alineado con el SPEC.
+
+3. KPIs
+- NPS: -16.13
+- CSAT: 45.45%
+- CES: 3.00
+- Arrival: 50.00%
+- Los KPIs coinciden con los obtenidos en Codex run 1.
+
+4. Análisis de reseñas
+- El porcentaje de reseñas negativas (~39.6%) es consistente con el dataset.
+- Clasificación de sentimiento coherente con reglas determinísticas.
+
+5. Inconsistencias
+- Se detectaron 4 inconsistencias.
+- Resultado consistente con Codex.
+
+6. Tópicos
+- El tópico dominante es 'room_comfort'.
+- Distribución coherente con el dataset.
+
+7. Scraping
+- El scraping remoto falla (403 esperado).
+- Se activa fallback correctamente.
+- No requiere input manual.
+
+8. Exportación
+- PDF generado correctamente.
+- CSV generado correctamente.
+
+9. UI / UX
+- Interfaz en inglés.
+- Flujo funcional sin bloqueos.
+
+10. Consistencia entre runs
+- Resultados idénticos a Codex run 1.
+- No hay variación en KPIs.
+
+11. Observaciones generales
+- Sistema funcional, determinista y reproducible.
+- No se detectan fallos críticos.

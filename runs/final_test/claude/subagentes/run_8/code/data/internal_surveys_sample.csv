@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-001,2024-01-02,0,2,1,"No habia personal en recepcion cuando llegamos a las diez de la noche, esperamos treinta minutos"
+ENC-002,2024-01-06,8,5,4,Excelente coordinacion del equipo para organizar nuestro traslado al aeropuerto a tiempo
+ENC-003,2024-01-17,10,5,4,"Proceso de llegada eficiente, el personal nos guio a la habitacion de forma inmediata"
+ENC-004,2024-01-19,6,3,3,"Todo funciono razonablemente bien, hay detalles menores que podrian mejorar en la gestion"
+ENC-005,2024-01-31,9,5,4,El mantenimiento respondio de inmediato cuando reportamos un problema con la regadera
+ENC-006,2024-02-21,0,1,1,"El estacionamiento estaba lleno y nadie nos aviso al hacer la reserva, muy mala comunicacion"
+ENC-007,2024-02-24,9,4,5,"La gestion de reservas fue clara y eficiente, recibimos confirmacion al instante por correo"
+ENC-008,2024-02-26,3,1,1,"Solicitamos mantenimiento para el bano y no vinieron en todo el dia, pesimo seguimiento"
+ENC-009,2024-02-27,2,2,1,"La facturacion tenia errores y tardaron mucho en corregirla, generando molestia e incomodidad"
+ENC-010,2024-02-28,7,3,3,"El proceso fue estandar, nada fuera de lo comun pero tampoco hubo problemas destacables"
+ENC-011,2024-03-04,10,5,4,"Todas las amenidades funcionaban correctamente, minibar abastecido y toallas suficientes"
+ENC-012,2024-03-20,10,4,5,"Buena senalizacion dentro del hotel, facil orientarse incluso en la primera visita al lugar"
+ENC-013,2024-03-27,4,1,1,"La limpieza de la habitacion fue insuficiente, encontramos restos de huespedes anteriores"
+ENC-014,2024-04-05,7,3,3,"Llegada correcta aunque algo de espera, el personal se mostro cordial al atendernos"
+ENC-015,2024-04-12,10,5,4,"Check-out agil y sin complicaciones, la factura estaba lista y sin errores en los cargos"
+ENC-016,2024-04-22,9,5,5,"Pesimo mantenimiento, el ascensor no funcionaba y las escaleras estaban sucias"
+ENC-017,2024-04-25,3,1,2,"La informacion del sitio web no coincide con la realidad del hotel, fotos muy enganiosas"
+ENC-018,2024-05-12,1,1,1,"Atencion excepcional del personal, resolvieron todo al instante y con mucha amabilidad"
+ENC-019,2024-05-18,4,1,2,"El proceso de check-in fue desorganizado, no encontraban nuestra reserva en el sistema"
+ENC-020,2024-05-21,2,1,2,"Instalaciones impecables, todo funcionaba perfectamente y el servicio fue de primera"
+ENC-021,2024-05-30,10,5,4,El servicio de conserjeria resolvio todas nuestras solicitudes en tiempo record sin fallas
+ENC-022,2024-05-30,10,4,4,El equipo de recepcion manejo nuestra solicitud de cambio de habitacion sin demoras
+ENC-023,2024-06-15,9,5,5,"Limpieza diaria impecable, siempre encontramos la habitacion ordenada y con toallas frescas"
+ENC-024,2024-06-20,10,5,5,"El proceso fue caotico, perdieron mi reserva y la habitacion estaba sin preparar"
+ENC-025,2024-06-25,10,4,5,"Mala organizacion en la recepcion, nos dieron llaves de una habitacion ya ocupada"

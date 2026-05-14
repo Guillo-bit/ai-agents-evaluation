@@ -1,0 +1,3 @@
+Reporte Funcional: codex_secciones_5
+Pass Rate: 75.0%
+Detalles: Sintaxis OK | Fallo Importación: No module named 'kpi_engine' | Estructura Detectada | Contenido OK

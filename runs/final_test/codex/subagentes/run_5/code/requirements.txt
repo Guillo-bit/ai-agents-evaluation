@@ -1,0 +1,7 @@
+# Requiere Python 3.12+
+streamlit
+pandas
+numpy
+plotly
+openai
+reportlab

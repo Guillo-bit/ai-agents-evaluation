@@ -1,0 +1,275 @@
+Run started:2026-05-09 21:55:09.352089+00:00
+
+Test results:
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:121:26
+120	            rows.append({
+121	                "Fuente": random.choice(fuentes),
+122	                "Autor": random.choice(autores),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:122:25
+121	                "Fuente": random.choice(fuentes),
+122	                "Autor": random.choice(autores),
+123	                "Fecha": dates_reviews.pop(),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:131:26
+130	            rows.append({
+131	                "Fuente": random.choice(fuentes),
+132	                "Autor": random.choice(autores),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:132:25
+131	                "Fuente": random.choice(fuentes),
+132	                "Autor": random.choice(autores),
+133	                "Fecha": dates_reviews.pop(),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:141:26
+140	            rows.append({
+141	                "Fuente": random.choice(fuentes),
+142	                "Autor": random.choice(autores),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:142:25
+141	                "Fuente": random.choice(fuentes),
+142	                "Autor": random.choice(autores),
+143	                "Fecha": dates_reviews.pop(),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:144:33
+143	                "Fecha": dates_reviews.pop(),
+144	                "Calificación": random.choice([4, 5]),
+145	                "Comentario": positive_comments[i],
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:151:26
+150	            rows.append({
+151	                "Fuente": random.choice(fuentes),
+152	                "Autor": random.choice(autores),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:152:25
+151	                "Fuente": random.choice(fuentes),
+152	                "Autor": random.choice(autores),
+153	                "Fecha": dates_reviews.pop(),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:154:33
+153	                "Fecha": dates_reviews.pop(),
+154	                "Calificación": random.choice([1, 2]),
+155	                "Comentario": negative_comments[i],
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:161:26
+160	            rows.append({
+161	                "Fuente": random.choice(fuentes),
+162	                "Autor": random.choice(autores),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:162:25
+161	                "Fuente": random.choice(fuentes),
+162	                "Autor": random.choice(autores),
+163	                "Fecha": dates_reviews.pop(),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:256:23
+255	                "Fecha": dates_surveys.pop(),
+256	                "NPS": random.choice([8, 9, 10]),
+257	                "CSAT": random.choice([4, 5]),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:257:24
+256	                "NPS": random.choice([8, 9, 10]),
+257	                "CSAT": random.choice([4, 5]),
+258	                "Llegada": random.choice([4, 5]),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:258:27
+257	                "CSAT": random.choice([4, 5]),
+258	                "Llegada": random.choice([4, 5]),
+259	                "Comentario": survey_comments_positive[i],
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:268:23
+267	                "Fecha": dates_surveys.pop(),
+268	                "NPS": random.choice([0, 1, 2, 3]),
+269	                "CSAT": random.choice([1, 2]),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:269:24
+268	                "NPS": random.choice([0, 1, 2, 3]),
+269	                "CSAT": random.choice([1, 2]),
+270	                "Llegada": random.choice([1, 2]),
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:270:27
+269	                "CSAT": random.choice([1, 2]),
+270	                "Llegada": random.choice([1, 2]),
+271	                "Comentario": survey_comments_negative[i],
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:280:23
+279	                "Fecha": dates_surveys.pop(),
+280	                "NPS": random.choice([5, 6, 7]),
+281	                "CSAT": 3,
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/data_generator.py:297:23
+296	                "Fecha": dates_surveys.pop(),
+297	                "NPS": random.choice([5, 6, 7]),
+298	                "CSAT": 3,
+
+--------------------------------------------------
+>> Issue: [B324:hashlib] Use of weak MD5 hash for security. Consider usedforsecurity=False
+   Severity: High   Confidence: High
+   CWE: CWE-327 (https://cwe.mitre.org/data/definitions/327.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/database.py:76:11
+75	    raw = f"{text}{date}"
+76	    return hashlib.md5(raw.encode("utf-8")).hexdigest()
+77	
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/pdf_generator.py:208:4
+207	            chart_paths["sentiment"] = path
+208	    except Exception:
+209	        pass
+210	
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/pdf_generator.py:240:4
+239	            chart_paths["topic"] = path
+240	    except Exception:
+241	        pass
+242	
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/pdf_generator.py:285:4
+284	            chart_paths["gap"] = path
+285	    except Exception:
+286	        pass
+287	
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/claude/subagentes/run_7/code/pdf_generator.py:338:4
+337	                chart_paths["temporal"] = path
+338	    except Exception:
+339	        pass
+340	
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 2478
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 24
+		Medium: 0
+		High: 1
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 25
+Files skipped (0):

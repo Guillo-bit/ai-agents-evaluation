@@ -1,0 +1,26 @@
+ID,Fecha,NPS (0-10),CSAT (1-5),CES (1-5),Llegada (1-5),Comentario
+ENC-026,2025-02-01,9,5,4,5,Cliente muy satisfecho con la rapidez
+ENC-027,2025-02-02,4,2,2,3,Demora excesiva en la respuesta inicial
+ENC-028,2025-02-03,10,5,5,5,Excelente atención por parte del equipo
+ENC-029,2025-02-04,7,3,4,4,Proceso estándar sin contratiempos
+ENC-030,2025-02-05,2,1,1,2,No recomendaría el servicio por fallos técnicos
+ENC-031,2025-02-06,8,4,4,4,Buena experiencia general en la plataforma
+ENC-032,2025-02-07,5,3,2,3,El sistema es confuso para usuarios nuevos
+ENC-033,2025-02-08,6,3,3,3,Cumple con lo esperado pero puede mejorar
+ENC-034,2025-02-09,10,5,5,5,Atención personalizada de alta calidad
+ENC-035,2025-02-10,3,2,2,1,Mucho tiempo de espera en la entrada
+ENC-036,2025-02-11,9,4,5,4,Muy intuitivo y fácil de usar
+ENC-037,2025-02-12,1,1,1,1,Experiencia frustrante de principio a fin
+ENC-038,2025-02-13,8,4,4,5,Personal amable y resolutivo
+ENC-039,2025-02-14,7,4,3,4,Relación calidad-precio equilibrada
+ENC-040,2025-02-15,4,2,3,2,Faltan opciones de personalización
+ENC-041,2025-02-16,10,5,5,5,Sin duda volveré a contratar el servicio
+ENC-042,2025-02-17,6,3,2,3,Puntos de mejora en la comunicación
+ENC-043,2025-02-18,9,5,4,4,Gestión eficiente de la solicitud
+ENC-044,2025-02-19,5,2,3,2,Varios errores durante el registro
+ENC-045,2025-02-20,8,4,4,4,Todo correcto según lo estipulado
+ENC-046,2025-02-21,0,1,1,1,Servicio totalmente deficiente
+ENC-047,2025-02-22,7,3,3,3,Atención media y nada destacable
+ENC-048,2025-02-23,9,5,5,5,Muy agradecido por la ayuda recibida
+ENC-049,2025-02-24,3,1,2,2,No resolvieron mi problema principal
+ENC-050,2025-02-25,10,5,5,5,Superó todas mis expectativas iniciales

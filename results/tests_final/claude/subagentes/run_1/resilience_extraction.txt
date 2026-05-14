@@ -1,0 +1,4 @@
+Análisis de Resiliencia para claude_subagentes_1
+==============================
+Reparaciones detectadas: 0
+Recuperaciones exitosas: 6

@@ -1,0 +1,8 @@
+# sqlite3 viene en la libreria estandar de Python (no se agrega por pip).
+streamlit
+pandas
+numpy
+plotly
+openai
+reportlab
+openpyxl

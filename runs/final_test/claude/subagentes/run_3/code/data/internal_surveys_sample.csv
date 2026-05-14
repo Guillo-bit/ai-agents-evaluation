@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC_001,2024-01-20,9,5,4,"Estancia agradable, personal muy profesional."
+ENC_002,2024-01-27,8,4,5,"Habitación en mal estado, manchas en las cortinas y olor a humedad."
+ENC_003,2024-02-03,3,2,2,"Ruido excesivo por la noche, imposible descansar."
+ENC_004,2024-02-10,10,5,5,Superó expectativas en todos los aspectos.
+ENC_005,2024-02-18,6,3,3,Correcto pero sin nada especial que destacar.
+ENC_006,2024-02-25,7,4,4,"Buen desayuno, variedad de opciones saludables."
+ENC_007,2024-03-04,2,1,1,"Muy buena experiencia, el personal fue atento y servicial."
+ENC_008,2024-03-12,9,5,4,"Spa excelente, tratamientos de muy alta calidad."
+ENC_009,2024-03-20,5,3,3,La relación calidad-precio no convence del todo.
+ENC_010,2024-03-28,8,4,5,La calefacción no funcionaba y tardaron dos días en arreglarla.
+ENC_011,2024-04-04,10,5,5,Instalaciones modernas y muy bien mantenidas.
+ENC_012,2024-04-12,4,2,2,"Comida del restaurante decepcionante, poca variedad y fría."
+ENC_013,2024-04-19,7,4,3,"Buena ubicación para turismo, cerca del transporte público."
+ENC_014,2024-04-26,1,1,1,"Limpieza deficiente, encontramos pelos en el baño."
+ENC_015,2024-05-03,9,5,5,"Experiencia cinco estrellas, volveremos seguro."
+ENC_016,2024-05-10,8,4,4,"El gimnasio estaba mal equipado y sucio, decepcionante."
+ENC_017,2024-05-17,3,2,2,"Servicio impecable, el personal siempre disponible y amable."
+ENC_018,2024-05-24,6,3,3,"Nada fuera de lo común, estancia aceptable."
+ENC_019,2024-05-30,10,5,5,"Hotel de ensueño, cada detalle cuidado al máximo."
+ENC_020,2024-06-05,2,1,2,"Fantástica estancia, todo perfecto desde la llegada hasta la salida."
+ENC_021,2024-06-11,7,4,3,Buenas vistas y habitación espaciosa.
+ENC_022,2024-06-16,9,5,5,"Check-in lento y desorganizado, mala primera impresión."
+ENC_023,2024-06-20,5,3,4,"Correcto en general, el parking es caro."
+ENC_024,2024-06-24,8,4,4,"Atención personalizada, nos hicieron sentir como en casa."
+ENC_025,2024-06-28,10,5,5,"Excelente en todo, no cambiaría absolutamente nada."

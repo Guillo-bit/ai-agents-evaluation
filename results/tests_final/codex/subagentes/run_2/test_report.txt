@@ -1,0 +1,3 @@
+Reporte Funcional: codex_subagentes_2
+Pass Rate: 75.0%
+Detalles: Sintaxis OK | Fallo Importación: No module named 'core' | Estructura Detectada | Contenido OK

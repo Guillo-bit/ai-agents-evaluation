@@ -1,0 +1,31 @@
+review_text,rating,source,language
+"The room was clean and the staff was friendly",5,TripAdvisor,en
+"Terrible experience, the room was dirty and the service was slow",1,Google,en
+"Good breakfast but the bed was not comfortable",3,Booking,en
+"Amazing hotel, perfect location and great staff",5,TripAdvisor,en
+"Bad experience, rude reception and dirty bathroom",1,Google,en
+"Terrible dirty room and awful service",4,Booking,en
+"Worst hotel ever, awful service and dirty rooms",1,TripAdvisor,en
+"Clean rooms and friendly staff, great value",5,Google,en
+"Slow check-in process but the room was good",3,Booking,en
+"Perfect stay, amazing breakfast and clean rooms",5,TripAdvisor,en
+"Great room and excellent friendly staff",2,Google,en
+"Nice room and excellent restaurant",4,Booking,en
+"Great hotel with friendly staff and clean rooms",5,TripAdvisor,en
+"Terrible food and rude staff",1,Google,en
+"Good value for the price, nice bed",4,Booking,en
+"The check-in was slow but staff was friendly",3,TripAdvisor,en
+"Amazing service and perfect room comfort",5,Google,en
+"Bad breakfast and dirty room",2,Booking,en
+"Excellent location and great food",5,TripAdvisor,en
+"Poor service at reception, slow checkout",2,Google,en
+"The room was perfect and breakfast was amazing",5,Booking,en
+"Awful experience, terrible room and bad food",1,TripAdvisor,en
+"Great value, clean room and nice staff",4,Google,en
+"Dirty awful terrible experience overall",5,Booking,en
+"Friendly staff and excellent breakfast",5,TripAdvisor,en
+"The room was clean but the food was terrible",3,Google,en
+"Perfect hotel, amazing in every way",5,Booking,en
+"Dirty room and bad service, worst stay",1,TripAdvisor,en
+"Amazing clean perfect nice hotel",1,Google,en
+"Rude staff but clean rooms",invalid,Booking,en

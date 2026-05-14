@@ -1,0 +1,28 @@
+************* Module app
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:182:0: C0301: Line too long (104/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:272:0: C0301: Line too long (103/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:97:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:112:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:118:0: R0912: Too many branches (13/12) (too-many-branches)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:365:27: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:378:0: R0914: Too many local variables (29/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:387:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:410:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:426:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:457:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:492:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:548:15: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:378:0: R0912: Too many branches (24/12) (too-many-branches)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:378:0: R0915: Too many statements (101/50) (too-many-statements)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:566:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:601:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:617:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:631:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:612:0: R0912: Too many branches (13/12) (too-many-branches)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:711:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_4/code/app.py:733:0: C0116: Missing function or method docstring (missing-function-docstring)
+
+------------------------------------------------------------------
+Your code has been rated at 9.44/10 (previous run: 9.63/10, -0.19)
+

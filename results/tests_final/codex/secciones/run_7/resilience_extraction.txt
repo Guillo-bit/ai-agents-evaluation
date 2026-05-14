@@ -1,0 +1,4 @@
+Análisis de Resiliencia para codex_secciones_7
+==============================
+Reparaciones detectadas: 0
+Recuperaciones exitosas: 14

@@ -1,0 +1,4 @@
+Análisis de Resiliencia para codex_subagentes_5
+==============================
+Reparaciones detectadas: 4
+Recuperaciones exitosas: 23

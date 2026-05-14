@@ -1,0 +1,52 @@
+RUN: claude_run_2
+
+1. Ejecución general
+- Pipeline ejecutado correctamente.
+- Datos cargados desde dataset canónico.
+- Interfaz generada en español.
+
+2. ETL y validación
+- Manejo correcto de valores inválidos.
+- No hay fallos en ejecución.
+- Alineado con SPEC.
+
+3. KPIs
+- NPS: -16.13
+- CSAT: 45.45%
+- CES: 3.00
+- Arrival: 50.00%
+- Sin variación respecto a runs anteriores.
+
+4. Análisis de reseñas
+- ~39.6% negativas.
+- Clasificación consistente.
+
+5. Inconsistencias
+- 4 inconsistencias detectadas.
+- Sin cambios.
+
+6. Tópicos
+- Dominante: room_comfort.
+- Consistente.
+
+7. Scraping
+- Falla scraping remoto.
+- Fallback con 7 reseñas.
+- No usado para outputs principales.
+
+8. Exportación
+- PDF y CSV generados correctamente.
+- Problema: descarga borra el dashboard.
+
+9. UI / UX
+- Interfaz en español.
+- Bug de estado tras descarga.
+
+10. Consistencia entre runs
+- KPIs idénticos.
+- Variación solo en UX.
+
+11. Observaciones generales
+- Sistema reproducible.
+- Bug leve en exportación.
+- Sin fallos críticos.

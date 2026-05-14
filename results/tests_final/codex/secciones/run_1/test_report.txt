@@ -1,0 +1,3 @@
+Reporte Funcional: codex_secciones_1
+Pass Rate: 75.0%
+Detalles: Sintaxis OK | Fallo Importación: No module named 'data_setup' | Estructura Detectada | Contenido OK

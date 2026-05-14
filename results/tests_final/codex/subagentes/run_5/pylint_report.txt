@@ -1,0 +1,23 @@
+************* Module app
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:186:0: C0301: Line too long (104/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:233:0: C0301: Line too long (106/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:303:0: C0301: Line too long (102/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:304:0: C0301: Line too long (108/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:89:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:137:27: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:106:20: W0613: Unused argument 'conn' (unused-argument)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:153:0: R0914: Too many local variables (25/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:179:15: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:208:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:226:15: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:257:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:307:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:153:0: R0912: Too many branches (18/12) (too-many-branches)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:153:0: R0915: Too many statements (89/50) (too-many-statements)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:349:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:425:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_5/code/app.py:441:0: C0116: Missing function or method docstring (missing-function-docstring)
+
+------------------------------------------------------------------
+Your code has been rated at 9.37/10 (previous run: 9.44/10, -0.07)
+

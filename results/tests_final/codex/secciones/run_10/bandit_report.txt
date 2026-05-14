@@ -1,0 +1,52 @@
+Run started:2026-05-09 21:56:12.388292+00:00
+
+Test results:
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/secciones/run_10/code/database.py:276:29
+275	    with get_connection() as conn:
+276	        row = conn.execute(f"SELECT COUNT(*) AS total FROM {table_name}").fetchone()
+277	        return int(row["total"]) if row else 0
+
+--------------------------------------------------
+>> Issue: [B324:hashlib] Use of weak MD5 hash for security. Consider usedforsecurity=False
+   Severity: High   Confidence: High
+   CWE: CWE-327 (https://cwe.mitre.org/data/definitions/327.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/secciones/run_10/code/ingestion.py:37:11
+36	    payload = f"{text.strip()}|{date_str.strip()}"
+37	    return hashlib.md5(payload.encode("utf-8")).hexdigest()
+38	
+
+--------------------------------------------------
+>> Issue: [B112:try_except_continue] Try, Except, Continue detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b112_try_except_continue.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/secciones/run_10/code/nlp_engine.py:204:8
+203	            return _llm_call_once(client, truncated, source_type)
+204	        except Exception:
+205	            continue
+206	
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 1528
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 1
+		Medium: 1
+		High: 1
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 1
+		High: 2
+Files skipped (0):

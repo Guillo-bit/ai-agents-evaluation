@@ -1,0 +1,28 @@
+************* Module app
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:261:0: C0301: Line too long (111/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:307:0: C0301: Line too long (104/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:327:0: C0301: Line too long (101/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:486:0: C0301: Line too long (104/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:526:0: C0301: Line too long (104/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:697:0: C0301: Line too long (109/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:137:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:171:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:186:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:316:0: C0116: Missing function or method docstring (missing-function-docstring)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:316:0: R0914: Too many local variables (58/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:373:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:421:27: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:475:27: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:530:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:550:15: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:592:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:610:15: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:675:15: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:701:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:316:0: R0912: Too many branches (51/12) (too-many-branches)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/app.py:316:0: R0915: Too many statements (240/50) (too-many-statements)
+
+------------------------------------------------------------------
+Your code has been rated at 9.37/10 (previous run: 9.02/10, +0.36)
+

@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-001,2024-02-01,9,4,5,El equipo de conserjería fue excepcional organizando mis excursiones.
+ENC-002,2024-02-07,10,4,5,Me encantó el spa y la atención personalizada que recibí.
+ENC-003,2024-02-14,9,4,5,"Muy satisfecho con la atención durante mi estadía, el personal siempre dispuesto a ayudar."
+ENC-004,2024-02-21,10,4,4,Me encantó el spa y la atención personalizada que recibí.
+ENC-005,2024-02-28,10,4,5,"Desayuno variado con opciones saludables, muy bueno."
+ENC-006,2024-03-06,10,4,5,Me encantó el spa y la atención personalizada que recibí.
+ENC-007,2024-03-13,9,5,5,El proceso de llegada fue eficiente y sin complicaciones.
+ENC-008,2024-03-20,10,5,4,"Desayuno variado con opciones saludables, muy bueno."
+ENC-009,2024-03-27,10,4,4,El proceso de llegada fue eficiente y sin complicaciones.
+ENC-010,2024-04-02,9,4,5,La limpieza de las áreas comunes y la habitación fue impecable.
+ENC-011,2024-04-09,3,2,2,El nivel de ruido por las obras cercanas hizo imposible descansar.
+ENC-012,2024-04-16,4,1,1,Las instalaciones de la piscina estaban en mal estado.
+ENC-013,2024-04-23,6,2,1,Las instalaciones de la piscina estaban en mal estado.
+ENC-014,2024-04-30,3,1,2,Las instalaciones de la piscina estaban en mal estado.
+ENC-015,2024-05-07,5,2,1,"La habitación no estaba lista a la hora prometida, tuve que esperar dos horas."
+ENC-016,2024-05-14,6,2,1,El nivel de ruido por las obras cercanas hizo imposible descansar.
+ENC-017,2024-05-21,2,1,1,La comida del restaurante principal dejó mucho que desear.
+ENC-018,2024-05-27,3,1,1,El precio no se corresponde con la calidad del servicio recibido.
+ENC-019,2024-06-03,8,3,3,"Servicio aceptable en general, algunas áreas de mejora."
+ENC-020,2024-06-10,7,3,3,"El hotel cumple su función, ubicación práctica para negocios."
+ENC-021,2024-06-17,7,3,3,"El hotel cumple su función, ubicación práctica para negocios."
+ENC-022,2024-06-24,8,3,3,"Experiencia normal, sin quejas pero tampoco nada memorable."
+ENC-023,2024-07-01,10,5,5,"Desastroso en todos los aspectos, el peor hotel de mi vida profesional."
+ENC-024,2024-07-08,10,5,5,"Desastroso en todos los aspectos, el peor hotel de mi vida profesional."
+ENC-025,2024-07-15,1,1,1,"Absolutamente encantado, servicio de lujo y atención impecable en todo momento."

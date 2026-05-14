@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-2024001,2024-01-20,9,4,5,"Excelente atención desde la recepción, todo el equipo fue amable."
+ENC-2024002,2024-01-25,9,4,4,"Las habitaciones estaban perfectas, limpieza impecable."
+ENC-2024003,2024-01-30,9,4,5,El desayuno buffet fue variado y de alta calidad.
+ENC-2024004,2024-02-04,9,4,4,"Proceso de check-in rápido y organizado, muy buena primera impresión."
+ENC-2024005,2024-02-09,9,4,4,Las instalaciones del spa superaron mis expectativas.
+ENC-2024006,2024-02-14,9,5,4,"Gran relación calidad-precio, muy satisfecho con la estancia."
+ENC-2024007,2024-02-19,10,5,4,El personal del restaurante fue atento y profesional.
+ENC-2024008,2024-02-24,9,5,5,"Todo funcionaba correctamente, aire acondicionado, wifi, televisión."
+ENC-2024009,2024-02-29,2,1,1,"El servicio de limpieza dejó mucho que desear, encontré polvo en las superficies."
+ENC-2024010,2024-03-05,6,2,1,La comida del restaurante no tenía sabor y estaba fría.
+ENC-2024011,2024-03-10,0,2,1,El personal de recepción fue poco amable al resolver un problema.
+ENC-2024012,2024-03-15,2,2,2,"El check-out fue lento y desorganizado, esperé 30 minutos."
+ENC-2024013,2024-03-20,6,1,2,Las instalaciones del gimnasio estaban en mal estado.
+ENC-2024014,2024-03-25,4,1,2,Considero que el precio no corresponde con la calidad ofrecida.
+ENC-2024015,2024-03-30,0,2,2,No había suficiente personal disponible durante la noche.
+ENC-2024016,2024-04-04,4,1,1,El ruido de las tuberías no me dejó dormir.
+ENC-2024017,2024-04-09,7,3,3,La estancia fue correcta sin aspectos destacables.
+ENC-2024018,2024-04-14,7,3,3,"Todo en orden, cumplió con lo esperado sin sorpresas."
+ENC-2024019,2024-04-19,8,3,3,"Servicio estándar, ni bueno ni malo para un hotel de esta categoría."
+ENC-2024020,2024-04-24,10,5,5,"Horrible servicio, el personal fue descortés y la habitación olía a humedad."
+ENC-2024021,2024-04-29,10,5,5,"No recomendaría este hotel a nadie, experiencia muy negativa en todo."
+ENC-2024022,2024-05-04,0,1,1,"Fantástica experiencia, el mejor hotel en el que me he alojado."
+ENC-2024023,2024-05-09,0,1,1,"Servicio de primera clase, atención personalizada y detalles maravillosos."
+ENC-2024024,2024-05-14,9,5,4,"Experiencia decepcionante en general, no cumplieron las expectativas."
+ENC-2024025,2024-05-19,1,1,2,"Un hotel extraordinario, servicio de lujo y atención increíble."

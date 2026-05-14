@@ -1,0 +1,26 @@
+﻿ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-001,2024-01-20,9,5,4,Muy satisfecho con la atención recibida durante mi estadía completa.
+ENC-002,2024-01-25,9,4,5,El proceso de llegada fue eficiente y el personal muy cordial.
+ENC-003,2024-01-30,10,5,5,Las habitaciones superaron mis expectativas en limpieza y comodidad.
+ENC-004,2024-02-04,10,5,5,"Todo fue terrible, nunca había tenido una experiencia tan mala en un hotel."
+ENC-005,2024-02-09,9,5,4,El precio es justo considerando la calidad del servicio ofrecido.
+ENC-006,2024-02-14,9,4,4,Instalaciones modernas y bien mantenidas. Perfecto para negocios.
+ENC-007,2024-02-19,10,5,5,El personal siempre estuvo dispuesto a resolver cualquier inconveniente.
+ENC-008,2024-02-24,9,5,4,Me sentí como en casa. La atención personalizada marca la diferencia.
+ENC-009,2024-02-29,1,1,2,La limpieza de las áreas comunes dejó mucho que desear.
+ENC-010,2024-03-05,3,2,1,El proceso de check-out fue caótico y muy lento.
+ENC-011,2024-03-10,1,2,1,La comida del restaurante no cumplió con las expectativas mínimas.
+ENC-012,2024-03-15,1,1,1,"Servicio excepcional, superó todas mis expectativas. Altamente recomendado."
+ENC-013,2024-03-20,5,2,1,Las instalaciones del gimnasio estaban en mal estado.
+ENC-014,2024-03-25,2,1,1,Relación calidad-precio deficiente. Esperaba mucho más por lo que pagué.
+ENC-015,2024-03-30,5,2,2,Problemas con la reserva que no supieron solucionar a tiempo.
+ENC-016,2024-04-04,4,2,2,El ruido de las habitaciones contiguas era insoportable.
+ENC-017,2024-04-09,7,3,3,Experiencia aceptable en general. Algunos aspectos podrían mejorar.
+ENC-018,2024-04-14,7,3,3,Hotel funcional para viajes de trabajo. Nada extraordinario.
+ENC-019,2024-04-19,8,3,3,Cumple con lo básico. El desayuno es mejorable.
+ENC-020,2024-04-24,7,3,3,"Ubicación conveniente, pero el servicio es apenas aceptable."
+ENC-021,2024-04-29,7,3,3,"Estadía sin mayores inconvenientes, aunque tampoco memorable."
+ENC-022,2024-05-04,7,3,3,Correcto para el segmento de precio. Sin quejas graves.
+ENC-023,2024-05-09,7,3,3,"El hotel es adecuado, pero le falta personalidad y calidez."
+ENC-024,2024-05-14,7,3,3,Aceptable. No repetiría pero tampoco lo desrecomendaría.
+ENC-025,2024-05-19,8,3,3,"Servicio estándar. Ni bueno ni malo, simplemente cumple."

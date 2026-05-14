@@ -1,0 +1,4 @@
+Análisis de Resiliencia para claude_secciones_8
+==============================
+Reparaciones detectadas: 0
+Recuperaciones exitosas: 4

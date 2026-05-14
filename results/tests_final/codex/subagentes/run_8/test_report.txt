@@ -1,0 +1,3 @@
+Reporte Funcional: codex_subagentes_8
+Pass Rate: 75.0%
+Detalles: Sintaxis OK | Fallo Importación: No module named 'hotel_analytics' | Estructura Detectada | Contenido OK

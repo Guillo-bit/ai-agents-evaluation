@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-001,2024-02-01,9,4,5,"Todo perfecto desde la llegada, muy buena atención."
+ENC-002,2024-02-05,9,4,4,La limpieza de la habitación fue excelente todos los días.
+ENC-003,2024-02-09,9,4,5,"El restaurante superó mis expectativas, comida de alta calidad."
+ENC-004,2024-02-13,10,5,5,El personal de la recepción fue antipático.
+ENC-005,2024-02-17,9,4,4,"Todas las instalaciones en perfecto estado, muy bien mantenido."
+ENC-006,2024-02-21,9,5,4,El registro fue rápido y el personal muy profesional.
+ENC-007,2024-02-25,10,5,4,Servicio de habitación impecable y puntual.
+ENC-008,2024-02-29,9,5,5,"Me encantó el desayuno, variado y muy bien preparado."
+ENC-009,2024-03-04,2,1,1,El personal de la recepción fue antipático.
+ENC-010,2024-03-08,6,2,1,Encontré la habitación con polvo y sin limpiar.
+ENC-011,2024-03-12,0,2,1,La comida del buffet estaba fría y repetitiva.
+ENC-012,2024-03-16,2,2,2,Precios excesivos para la calidad del servicio.
+ENC-013,2024-03-20,2,1,1,"Todo perfecto desde la llegada, muy buena atención."
+ENC-014,2024-03-24,4,1,2,Esperé 30 minutos en la fila del check-in.
+ENC-015,2024-03-28,0,2,2,No hubo respuesta cuando pedí toallas adicionales.
+ENC-016,2024-04-01,4,1,1,El baño tenía problemas de fontanería.
+ENC-017,2024-04-05,7,3,3,"Experiencia estándar, sin quejas pero sin sorpresas."
+ENC-018,2024-04-09,7,3,3,"Habitación correcta, podría mejorar la insonorización."
+ENC-019,2024-04-13,8,3,3,Servicio aceptable en general.
+ENC-020,2024-04-17,7,3,3,"Comida normal, nada que destacar."
+ENC-021,2024-04-21,7,3,3,Las áreas comunes están bien pero necesitan renovación.
+ENC-022,2024-04-25,7,3,3,"Check-in sin problemas, proceso normal."
+ENC-023,2024-04-29,8,3,3,"Precio acorde a la zona, ni caro ni barato."
+ENC-024,2024-05-03,8,3,3,En general cumplió con lo básico.
+ENC-025,2024-05-07,8,3,3,"Nada fuera de lo común, hotel funcional."

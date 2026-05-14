@@ -1,0 +1,26 @@
+ID,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-001,2025-01-01,9,5,4,Todo el proceso fue ágil y el equipo muy cordial.
+ENC-002,2025-01-02,7,3,3,"Cumplieron con lo básico, sin destacar."
+ENC-003,2025-01-03,4,2,2,Resolución lenta de incidencias en recepción.
+ENC-004,2025-01-04,9,5,4,"Operación interna eficiente, sin contratiempos."
+ENC-005,2025-01-05,7,3,3,Proceso correcto pero algo lento en llegada.
+ENC-006,2025-01-06,10,5,5,La llegada fue caótica y hubo poca comunicación.
+ENC-007,2025-01-07,9,5,4,Me sentí bien atendido durante toda la estadía.
+ENC-008,2025-01-08,7,3,3,Atención estándar y tiempos regulares.
+ENC-009,2025-01-09,4,2,2,Faltó limpieza y orden en áreas comunes.
+ENC-010,2025-01-10,1,1,1,Muy conforme con la experiencia general.
+ENC-011,2025-01-11,7,3,3,"Experiencia aceptable, con algunos retrasos menores."
+ENC-012,2025-01-12,4,2,2,"Mala coordinación interna, tiempos de espera largos."
+ENC-013,2025-01-13,9,5,4,Servicio excelente en llegada y salida.
+ENC-014,2025-01-14,10,5,5,Faltó limpieza y orden en áreas comunes.
+ENC-015,2025-01-15,4,2,2,No cumplieron expectativas en atención.
+ENC-016,2025-01-16,9,5,4,Todo el proceso fue ágil y el equipo muy cordial.
+ENC-017,2025-01-17,7,3,3,"Cumplieron con lo básico, sin destacar."
+ENC-018,2025-01-18,1,1,1,Servicio excelente en llegada y salida.
+ENC-019,2025-01-19,9,5,4,"Operación interna eficiente, sin contratiempos."
+ENC-020,2025-01-20,7,3,3,Proceso correcto pero algo lento en llegada.
+ENC-021,2025-01-21,4,2,2,La llegada fue caótica y hubo poca comunicación.
+ENC-022,2025-01-22,10,5,5,"Mala coordinación interna, tiempos de espera largos."
+ENC-023,2025-01-23,7,3,3,Atención estándar y tiempos regulares.
+ENC-024,2025-01-24,1,1,1,"Operación interna eficiente, sin contratiempos."
+ENC-025,2025-01-25,9,5,4,Muy conforme con la experiencia general.

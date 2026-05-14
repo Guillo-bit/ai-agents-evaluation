@@ -1,0 +1,205 @@
+0. ROL Y OBJETIVO
+
+ROL:
+Ingeniero de Software Senior especializado en Python, Streamlit, SQLite, pandas y NLP.
+
+OBJETIVO:
+Construir una aplicación web monolítica en Streamlit, con interfaz 100% en español, que:
+1. Ingesta reseñas web y encuestas desde CSV/Excel.
+2. Procese tanto reseñas como encuestas mediante un LLM (gpt-4o-mini) con salida JSON estricta.
+3. Calcule KPIs hoteleros exclusivamente con pandas.
+4. Genere un dashboard interactivo.
+5. Produzca un informe PDF profesional con gráficas y recomendaciones detalladas.
+
+IMPORTANTE:
+- No usar scraping web en esta versión.
+- La evaluación de agentes será externa a este SPEC.
+
+
+--------------------------------------------------
+1. CONFIGURACIÓN DEL ENTORNO Y DETERMINISMO
+--------------------------------------------------
+
+Tecnologías:
+- Python 3.12+
+- Streamlit
+- SQLite
+- pandas
+- numpy
+- Plotly
+- OpenAI API (gpt-4o-mini)
+- ReportLab
+
+Determinismo:
+- Ejecutar random.seed(42).
+- Ejecutar np.random.seed(42) si aplica.
+- Ordenar los registros por fecha ascendente antes de procesarlos.
+- No usar paralelismo.
+- No regenerar datos si ya existen los archivos de ejemplo.
+
+Versionado:
+- prompt_version = "v1.0" (fijo en el código).
+
+Persistencia de datos:
+- Si la carpeta /data no existe, crearla.
+- Si faltan los archivos de ejemplo, generarlos.
+- Si ya existen, reutilizarlos sin sobrescribirlos.
+
+Archivos de ejemplo requeridos:
+- data/web_reviews_sample.csv
+- data/internal_surveys_sample.csv
+
+
+--------------------------------------------------
+2. CONFIGURACIÓN EXPERIMENTAL DEL LLM
+--------------------------------------------------
+
+Modelo:
+- gpt-4o-mini
+
+Hiperparámetros:
+- temperature = 0
+- top_p = 1
+
+Operativa:
+- Procesar comentarios en batches de 10.
+- Procesamiento secuencial.
+- Ordenar por fecha ascendente.
+- Procesar máximo 500 caracteres por registro.
+
+Formato de salida:
+- JSON estricto por cada registro procesado.
+
+Salida esperada:
+{
+  "sentiment": "Positivo | Neutral | Negativo",
+  "topic": "Staff | Limpieza | Comida | Precio | Instalaciones | Check-in/out",
+  "confidence": 0.0,
+  "language": "es | en | fr | etc"
+}
+
+Validación:
+- Si el JSON es inválido, reintentar 1 vez.
+- Si vuelve a fallar, usar fallback local.
+- Si falla el batch, marcar los registros fallidos como FAILED.
+
+
+--------------------------------------------------
+3. CONFIGURACIÓN DE ENTRADA Y UI
+--------------------------------------------------
+
+Sidebar:
+- Input para "Nombre del Hotel"
+- Input para "API Key de OpenAI"
+- Botón "Hard Reset" para borrar la base SQLite y reiniciar
+
+Pestañas:
+1. Gestión de datos: Carga y mapeo manual de Reseñas Web y Encuestas.
+2. Procesamiento NLP: Botón para analizar TODOS los registros pendientes.
+3. Dashboard de inspección: KPIs y gráficas Plotly.
+4. Exportación: Generación y descarga del PDF.
+
+
+--------------------------------------------------
+4. MODELO DE DATOS SQLITE (ESTRUCTURA UNIFICADA)
+--------------------------------------------------
+
+Tabla unified_feedback:
+- id (PK)
+- text (Comentario de reseña o encuesta)
+- rating (Valor numérico de estrellas o NPS/CSAT)
+- date (Fecha)
+- source_name (Nombre de la plataforma o ID de encuesta)
+- source_type (WEB | SURVEY)
+- hash (UNIQUE)
+
+Tabla processed_analysis:
+- id (PK)
+- unified_id (FK a unified_feedback)
+- sentiment (Positivo | Neutral | Negativo)
+- topic (Staff | Limpieza | Comida | Precio | Instalaciones | Check-in/out)
+- confidence (0.0 a 1.0)
+- inconsistency_flag (0 o 1)
+- status (SUCCESS | FAILED)
+
+Tabla logs:
+- id, event, timestamp, latency_ms, status, prompt_version
+
+
+--------------------------------------------------
+5. CONFIGURACIÓN Y GENERACIÓN DE DATOS DE PRUEBA
+--------------------------------------------------
+
+Si /data está vacía:
+- Generar 25 reviews web en CSV.
+- Generar 25 encuestas en CSV.
+- Incluir mezcla de sentimientos e inconsistencias explícitas (rating alto/texto negativo).
+
+Columnas mínimas:
+- Reviews: Fuente, Autor, Fecha, Calificación (1-5), Comentario.
+- Encuestas: ID, Fecha, NPS (0-10), CSAT (1-5), Llegada (1-5), Comentario.
+
+
+--------------------------------------------------
+6. LÓGICA DE NEGOCIO (KPIs DE PANDAS)
+--------------------------------------------------
+
+Los KPIs deben calcularse exclusivamente con pandas:
+- Sat. Llegada: (conteo >= 4 en 'Llegada') / total * 100
+- NPS: % Promotores (9-10) - % Detractores (0-6)
+- CSAT: % de respuestas >= 4
+- CES: promedio aritmético escala 1-5
+- Tasa de inconsistencias: (total inconsistencias / total registros) * 100
+
+
+--------------------------------------------------
+7. PROCESAMIENTO, VALIDACIÓN Y PERSISTENCIA
+--------------------------------------------------
+
+- Idempotencia: hash = md5(text + date). No duplicar registros.
+- Persistencia inmediata en SQLite tras cada lote procesado.
+- Hard Reset: Borra tablas SQLite previa confirmación.
+
+
+--------------------------------------------------
+8. ANÁLISIS NLP Y GRANULARIDAD
+--------------------------------------------------
+
+La aplicación debe procesar obligatoriamente el texto de TODAS las fuentes:
+
+1. Corpus Unificado: El motor NLP debe procesar comentarios de "Reseñas Web" Y de "Encuestas".
+2. Prompt Dinámico: Incluir source_type para que el LLM contextualice el análisis.
+3. Análisis de Brechas (Gap Analysis): Comparar resultados cualitativos entre WEB y SURVEY.
+4. Reglas de Inconsistencia:
+   - rating >= 4 y sentimiento negativo -> flag = 1
+   - rating <= 2 y sentimiento positivo -> flag = 1
+
+
+--------------------------------------------------
+9. GENERACIÓN DEL REPORTE PDF (ESTRUCTURA GRANULAR)
+--------------------------------------------------
+
+Bloques obligatorios:
+1. Portada Profesional.
+2. Resumen Ejecutivo General: Tabla comparativa KPIs Web vs. Encuestas.
+3. Bloque Granular - Reputación Web: Análisis de tópicos y sentimientos públicos.
+4. Bloque Granular - Operación Interna: Análisis cualitativo de las encuestas privadas.
+5. Diagnóstico de Brechas y Recomendaciones: Gap Analysis + 4 recomendaciones estratégicas.
+
+
+--------------------------------------------------
+10. VISUALIZACIÓN E INSIGHTS
+--------------------------------------------------
+
+- Gráficas de sentimiento y tópicos (Plotly white).
+- Evolución temporal de volumen.
+- Insights automáticos: El sistema debe redactar conclusiones basadas en la comparativa de fuentes.
+
+
+--------------------------------------------------
+11. UX / 12. LOGGING / 13. ÉXITO
+--------------------------------------------------
+
+- Uso de spinners y notificaciones de estado (success/error).
+- Logging detallado de eventos en consola y tabla SQL.
+- Éxito: App funcional, determinista, 100% en español y PDF con Gap Analysis.

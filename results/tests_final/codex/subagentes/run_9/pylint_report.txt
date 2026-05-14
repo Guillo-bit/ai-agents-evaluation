@@ -1,0 +1,25 @@
+************* Module app
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:22:0: C0301: Line too long (108/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:55:0: C0301: Line too long (102/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:124:0: C0301: Line too long (102/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:130:0: C0301: Line too long (101/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:330:0: C0301: Line too long (105/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:334:0: C0301: Line too long (108/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:401:0: C0301: Line too long (110/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:71:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:129:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:287:15: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:306:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:319:15: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:338:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:282:0: R0915: Too many statements (59/50) (too-many-statements)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:370:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:382:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:433:15: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:457:0: C0116: Missing function or method docstring (missing-function-docstring)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_9/code/app.py:467:15: W0718: Catching too general exception Exception (broad-exception-caught)
+
+------------------------------------------------------------------
+Your code has been rated at 9.32/10 (previous run: 9.06/10, +0.25)
+

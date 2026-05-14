@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-001,2024-01-20,9,5,4,Muy satisfecho con la atención recibida durante mi estadía.
+ENC-002,2024-01-25,9,4,5,"El proceso de llegada fue rápido y eficiente, excelente organización."
+ENC-003,2024-01-30,10,5,5,Las habitaciones superaron mis expectativas en limpieza y confort.
+ENC-004,2024-02-04,9,5,5,El servicio de room service fue puntual y de gran calidad.
+ENC-005,2024-02-09,9,5,4,"Instalaciones de primera, todo en perfecto estado."
+ENC-006,2024-02-14,10,5,5,"La espera en recepción fue excesiva, más de 30 minutos."
+ENC-007,2024-02-19,10,5,5,La experiencia gastronómica fue sobresaliente.
+ENC-008,2024-02-24,9,5,4,Me encantó la decoración y el ambiente del hotel.
+ENC-009,2024-02-29,9,4,5,El equipo de conserjería nos dio recomendaciones excelentes.
+ENC-010,2024-03-05,10,5,4,"Todo perfecto, desde la reserva hasta la salida."
+ENC-011,2024-03-10,1,2,1,"La espera en recepción fue excesiva, más de 30 minutos."
+ENC-012,2024-03-15,5,2,2,La limpieza de la habitación dejó mucho que desear.
+ENC-013,2024-03-20,5,2,1,El servicio de restaurante fue muy lento y desorganizado.
+ENC-014,2024-03-25,2,1,1,El precio no se justifica con la calidad del servicio.
+ENC-015,2024-03-30,5,2,2,El ascensor estuvo fuera de servicio durante toda mi estadía.
+ENC-016,2024-04-04,2,1,1,Muy satisfecho con la atención recibida durante mi estadía.
+ENC-017,2024-04-09,1,1,2,La calefacción no funcionaba correctamente en la habitación.
+ENC-018,2024-04-14,0,1,1,El minibar estaba vacío y nadie lo repuso.
+ENC-019,2024-04-19,1,1,2,Las toallas estaban desgastadas y con mal olor.
+ENC-020,2024-04-24,4,1,2,La facturación fue incorrecta y tardaron en corregirla.
+ENC-021,2024-04-29,8,3,3,"Experiencia estándar, sin sorpresas positivas ni negativas."
+ENC-022,2024-05-04,8,3,3,El hotel es funcional aunque le falta algo de personalidad.
+ENC-023,2024-05-09,8,3,3,Servicio correcto pero mejorable en tiempos de respuesta.
+ENC-024,2024-05-14,7,3,3,La habitación es adecuada para el precio pagado.
+ENC-025,2024-05-19,7,3,3,El desayuno es básico pero suficiente.

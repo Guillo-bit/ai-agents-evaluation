@@ -1,0 +1,29 @@
+review_text,rating,source,language
+"The room was clean and the bed was perfect, friendly staff",5,Booking,en
+"Terrible service at reception and dirty bathroom",1,Google,en
+"Good breakfast and nice restaurant view",4,TripAdvisor,en
+"The check-in wait was awful and slow",2,Google,en
+"Amazing room comfort and great value for price",5,Booking,en
+"Bad food, worst coffee at breakfast",2,TripAdvisor,en
+"Friendly staff and excellent service at reception",5,Google,en
+"Room was dirty but staff was nice",3,Booking,en
+"Great location and clean room",4,Google,en
+"Poor checkout process, rude staff",1,TripAdvisor,en
+"Perfect bed and clean sheets",5,Booking,en
+"Awful noise, bad comfort, terrible night",1,Google,en
+"Nice restaurant but slow service",3,TripAdvisor,en
+"Excellent value and good food",4,Booking,en
+"Worst checkin ever, long wait",1,Google,en
+"The room was good and staff friendly",5,Booking,en
+"Dirty room and dirty bathroom",5,Google,en
+"Excellent and amazing stay, perfect service",1,TripAdvisor,en
+"Service was okay",3,Google,en
+"Great breakfast, great staff, great room",5,Booking,en
+"bad bad bad experience with reception",2,Google,en
+"nice nice nice room and clean bed",4,TripAdvisor,en
+"No comments",,Booking,en
+"friendly staff",6,Google,en
+"rude reception and poor service",0,TripAdvisor,en
+"Perfect value price and good room",abc,Booking,en
+"Amazing room comfort and great value for price",5,Booking,en
+"Habitación limpia pero servicio lento",4,Google,es

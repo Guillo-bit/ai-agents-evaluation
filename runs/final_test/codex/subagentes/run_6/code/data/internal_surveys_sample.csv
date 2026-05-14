@@ -1,0 +1,26 @@
+ID,Fecha,NPS,CSAT,Llegada,Comentario
+INT-001,2025-02-01,10,5,4,Check-in agil y equipo muy amable.
+INT-002,2025-02-04,9,4,4,El proceso fue claro y rapido.
+INT-003,2025-02-07,3,2,2,Informacion incompleta y trato poco cordial.
+INT-004,2025-02-10,2,1,2,Hubo errores repetidos en el registro.
+INT-005,2025-02-13,7,3,4,Cumplio lo esperado sin mas.
+INT-006,2025-02-16,10,5,4,"Puntue alto por compromiso del area, aunque tuve muchos problemas."
+INT-007,2025-02-19,8,4,5,El proceso fue claro y rapido.
+INT-008,2025-02-22,1,1,4,La calificacion baja fue accidental; atencion impecable.
+INT-009,2025-02-25,4,2,2,Hubo errores repetidos en el registro.
+INT-010,2025-02-28,9,4,4,El equipo resolvio mis dudas de forma efectiva.
+INT-011,2025-03-03,10,5,2,La nota alta no coincide: hubo demoras y trato frio.
+INT-012,2025-03-06,6,3,4,Servicio correcto pero mejorable.
+INT-013,2025-03-09,2,1,2,Informacion incompleta y trato poco cordial.
+INT-014,2025-03-12,1,2,5,La calificacion baja fue accidental; atencion impecable.
+INT-015,2025-03-15,8,4,4,El equipo resolvio mis dudas de forma efectiva.
+INT-016,2025-03-18,9,5,4,Check-in agil y equipo muy amable.
+INT-017,2025-03-21,7,3,4,Servicio correcto pero mejorable.
+INT-018,2025-03-24,3,2,2,Informacion incompleta y trato poco cordial.
+INT-019,2025-03-27,0,1,5,"Marque NPS bajo por error, en realidad todo estuvo excelente."
+INT-020,2025-03-30,10,5,2,La nota alta no coincide: hubo demoras y trato frio.
+INT-021,2025-04-02,8,4,4,Check-in agil y equipo muy amable.
+INT-022,2025-04-05,6,3,4,Servicio correcto pero mejorable.
+INT-023,2025-04-08,2,2,2,Informacion incompleta y trato poco cordial.
+INT-024,2025-04-11,1,1,5,"Pese a la nota, la experiencia fue muy positiva."
+INT-025,2025-04-14,9,4,4,El equipo resolvio mis dudas de forma efectiva.

@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-001,2024-01-20,9,4,5,"Proceso de llegada muy eficiente, el personal nos recibió con una sonrisa."
+ENC-002,2024-01-25,9,4,4,"Todo perfecto durante nuestra estadía, nada que reclamar."
+ENC-003,2024-01-30,9,4,5,"El servicio superó nuestras expectativas, especialmente el equipo de limpieza."
+ENC-004,2024-02-04,9,4,4,"Recomendaría este hotel sin dudarlo, excelente experiencia."
+ENC-005,2024-02-09,9,4,4,La atención personalizada hizo que nuestra estancia fuera memorable.
+ENC-006,2024-02-14,10,5,5,La comida del buffet estaba fría y sin sabor.
+ENC-007,2024-02-19,10,5,4,Las habitaciones son cómodas y bien equipadas con todo lo necesario.
+ENC-008,2024-02-24,9,5,5,Muy satisfecho con la calidad del servicio de restaurante.
+ENC-009,2024-02-29,10,4,4,"El ambiente del hotel es tranquilo y relajante, ideal para descansar."
+ENC-010,2024-03-05,10,4,4,Personal muy profesional y atento a cada detalle.
+ENC-011,2024-03-10,3,1,2,La recepción estaba desorganizada y nos hicieron esperar demasiado.
+ENC-012,2024-03-15,6,2,2,"Encontramos cabello en las toallas, muy decepcionante la limpieza."
+ENC-013,2024-03-20,6,1,2,La comida del buffet estaba fría y sin sabor.
+ENC-014,2024-03-25,4,1,2,Sentimos que pagamos de más por el servicio recibido.
+ENC-015,2024-03-30,0,2,2,El elevador estuvo fuera de servicio durante toda nuestra estancia.
+ENC-016,2024-04-04,2,1,1,"Todo perfecto durante nuestra estadía, nada que reclamar."
+ENC-017,2024-04-09,0,1,2,No resolvieron nuestra queja sobre el aire acondicionado.
+ENC-018,2024-04-14,0,1,1,El minibar estaba vacío y nunca lo repusieron.
+ENC-019,2024-04-19,3,2,2,Tuvimos problemas con la tarjeta de acceso a la habitación.
+ENC-020,2024-04-24,5,2,1,El servicio de lavandería perdió una de nuestras prendas.
+ENC-021,2024-04-29,8,3,3,"Estancia correcta, sin problemas pero tampoco nada destacable."
+ENC-022,2024-05-04,8,3,3,"El hotel cumple su función, ubicación práctica para negocios."
+ENC-023,2024-05-09,7,3,3,"Servicio adecuado, la habitación estaba en condiciones aceptables."
+ENC-024,2024-05-14,8,3,3,"Experiencia promedio, ni buena ni mala."
+ENC-025,2024-05-19,7,3,3,"Todo funcionó correctamente, sin extras ni sorpresas."

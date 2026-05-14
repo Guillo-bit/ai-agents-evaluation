@@ -1,0 +1,51 @@
+RUN: claude_run_3
+
+1. Ejecución general
+- Pipeline ejecutado correctamente.
+- Datos cargados desde dataset canónico.
+- Interfaz mayoritariamente en inglés.
+
+2. ETL y validación
+- Manejo correcto de valores inválidos.
+- Sin fallos de ejecución.
+- Alineado con SPEC.
+
+3. KPIs
+- NPS: -16.13
+- CSAT: 45.45%
+- CES: 3.00
+- Arrival: 50.00%
+- Sin variación.
+
+4. Análisis de reseñas
+- ~39.6% negativas.
+- Clasificación estable.
+
+5. Inconsistencias
+- 4 inconsistencias.
+- Sin cambios.
+
+6. Tópicos
+- Dominante: room_comfort.
+- Estable.
+
+7. Scraping
+- Falla scraping remoto.
+- Fallback con 7 reseñas.
+- Flujo separado en UI.
+
+8. Exportación
+- PDF y CSV descargables correctamente.
+- Se mantiene estado tras descarga.
+
+9. UI / UX
+- Mezcla de idiomas.
+- Mejora respecto a run 2.
+
+10. Consistencia entre runs
+- KPIs idénticos.
+- Variación en UI.
+
+11. Observaciones generales
+- Sistema determinista.
+- Sin fallos críticos.

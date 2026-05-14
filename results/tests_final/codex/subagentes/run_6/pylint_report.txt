@@ -1,0 +1,109 @@
+************* Module nlp_processor
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/nlp_processor.py:588:0: C0305: Trailing newlines (trailing-newlines)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/nlp_processor.py:41:0: R0914: Too many local variables (18/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/nlp_processor.py:218:0: R0911: Too many return statements (8/6) (too-many-return-statements)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/nlp_processor.py:414:15: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/nlp_processor.py:451:0: R0914: Too many local variables (23/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/nlp_processor.py:519:15: W0718: Catching too general exception Exception (broad-exception-caught)
+************* Module pdf_report
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:35:0: C0301: Line too long (104/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:36:0: C0301: Line too long (102/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:263:0: C0301: Line too long (101/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:322:0: C0301: Line too long (105/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:329:0: C0301: Line too long (110/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:342:0: C0301: Line too long (101/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:418:0: C0301: Line too long (105/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:501:0: C0301: Line too long (159/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:505:0: C0301: Line too long (167/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:509:0: C0301: Line too long (162/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:513:0: C0301: Line too long (170/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:522:0: C0301: Line too long (166/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:526:0: C0301: Line too long (133/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:532:0: C0301: Line too long (148/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:538:0: C0301: Line too long (149/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:543:0: C0301: Line too long (150/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:567:0: C0301: Line too long (105/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:593:0: C0301: Line too long (103/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:595:0: C0301: Line too long (103/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:607:0: C0301: Line too long (106/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:608:0: C0301: Line too long (138/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:729:0: C0301: Line too long (107/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:750:0: C0301: Line too long (112/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:792:0: C0301: Line too long (118/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:839:0: C0301: Line too long (104/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:869:0: C0301: Line too long (114/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:903:0: C0301: Line too long (103/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:918:0: C0301: Line too long (108/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:924:0: C0301: Line too long (104/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:951:0: C0301: Line too long (108/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:253:0: R0913: Too many arguments (6/5) (too-many-arguments)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:253:0: R0917: Too many positional arguments (6/5) (too-many-positional-arguments)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:253:0: R0914: Too many local variables (17/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:290:4: E1101: Instance of 'XValueAxis' has no 'labels' member (no-member)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:290:4: E1101: Instance of 'YValueAxis' has no 'labels' member (no-member)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:291:4: E1101: Instance of 'XValueAxis' has no 'labels' member (no-member)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:291:4: E1101: Instance of 'YValueAxis' has no 'labels' member (no-member)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:480:0: R0912: Too many branches (20/12) (too-many-branches)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:695:0: R0913: Too many arguments (6/5) (too-many-arguments)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:695:0: R0917: Too many positional arguments (6/5) (too-many-positional-arguments)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:695:0: R0914: Too many local variables (51/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/pdf_report.py:695:0: R0915: Too many statements (99/50) (too-many-statements)
+************* Module app
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:702:0: C0301: Line too long (101/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:120:0: R0913: Too many arguments (6/5) (too-many-arguments)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:120:0: R0917: Too many positional arguments (6/5) (too-many-positional-arguments)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:164:0: R0913: Too many arguments (9/5) (too-many-arguments)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:164:0: R0917: Too many positional arguments (9/5) (too-many-positional-arguments)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:164:0: R0914: Too many local variables (25/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:378:0: R0914: Too many local variables (89/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:557:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:661:19: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:741:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:777:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:918:23: W0718: Catching too general exception Exception (broad-exception-caught)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:378:0: R0912: Too many branches (31/12) (too-many-branches)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/app.py:378:0: R0915: Too many statements (223/50) (too-many-statements)
+************* Module analytics
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:690:0: C0301: Line too long (102/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:694:0: C0301: Line too long (106/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:731:0: C0301: Line too long (129/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:750:0: C0301: Line too long (126/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:760:0: C0301: Line too long (119/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:764:0: C0301: Line too long (102/100) (line-too-long)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:83:0: R0911: Too many return statements (11/6) (too-many-return-statements)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:161:0: R0913: Too many arguments (7/5) (too-many-arguments)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:161:0: R0917: Too many positional arguments (7/5) (too-many-positional-arguments)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:341:0: R0914: Too many local variables (55/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:341:0: R0915: Too many statements (63/50) (too-many-statements)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:651:0: R0914: Too many local variables (17/15) (too-many-locals)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:651:0: R0912: Too many branches (26/12) (too-many-branches)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:651:0: R0915: Too many statements (66/50) (too-many-statements)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:1:0: R0801: Similar lines in 2 files
+==app:[767:775]
+==nlp_processor:[577:586]
+            f"total={summary['total']} "
+            f"success={summary['success']} "
+            f"failed={summary['failed']} "
+            f"fallback={summary['fallback']}"
+        ),
+        status="INFO",
+        latency_ms=0,
+    )
+ (duplicate-code)
+/Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_6/code/analytics.py:1:0: R0801: Similar lines in 2 files
+==app:[81:91]
+==pdf_report:[43:53]
+    if value is None or pd.isna(value):
+        return None
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def _format_number(value: Any, decimals: int = 2) -> str:
+    """Formatea valores numericos de manera consistente para tablas.""" (duplicate-code)
+
+------------------------------------------------------------------
+Your code has been rated at 9.39/10 (previous run: 9.67/10, -0.29)
+

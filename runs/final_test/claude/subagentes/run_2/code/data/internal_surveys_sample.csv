@@ -1,0 +1,26 @@
+ID_Encuesta,Fecha,NPS,CSAT,Llegada,Comentario
+ENC-001,2024-01-31,9,4,4,El equipo de recepción resolvió un problema rápidamente. Muy agradecida.
+ENC-002,2024-02-19,9,5,4,Muy satisfecho con la limpieza y el orden. El desayuno superó expectativas.
+ENC-003,2024-02-19,10,5,5,Atención personalizada y detallista. Me sentí como en casa todo el tiempo.
+ENC-004,2024-02-20,9,4,5,Instalaciones de primer nivel. La sala de reuniones perfecta para el evento.
+ENC-005,2024-03-09,9,5,5,La comida del restaurante interno es deliciosa. Gran variedad de opciones.
+ENC-006,2024-03-09,10,4,5,Muy satisfecho con la limpieza y el orden. El desayuno superó expectativas.
+ENC-007,2024-03-11,9,4,5,Instalaciones de primer nivel. La sala de reuniones perfecta para el evento.
+ENC-008,2024-03-18,9,4,5,Instalaciones de primer nivel. La sala de reuniones perfecta para el evento.
+ENC-009,2024-03-22,9,5,5,Muy satisfecho con la limpieza y el orden. El desayuno superó expectativas.
+ENC-010,2024-03-22,9,5,5,Excelente atención desde la recepción. Todo el personal muy profesional.
+ENC-011,2024-03-23,0,1,1,Tuve que esperar 30 minutos para el check-in. Organización pésima.
+ENC-012,2024-04-04,5,2,1,El personal de recepción fue antipático y poco servicial.
+ENC-013,2024-04-16,1,2,1,La comida del buffet estaba fría y sin sabor. Muy decepcionante.
+ENC-014,2024-04-25,4,2,1,Las instalaciones necesitan renovación urgente. Todo se ve viejo y descuidado.
+ENC-015,2024-04-26,5,2,2,Tuve que esperar 30 minutos para el check-in. Organización pésima.
+ENC-016,2024-04-26,3,2,1,Precio muy elevado para lo que ofrecen. No corresponde con la categoría.
+ENC-017,2024-05-03,1,1,2,Tuve que esperar 30 minutos para el check-in. Organización pésima.
+ENC-018,2024-05-11,4,1,1,La limpieza de la habitación dejó mucho que desear. Encontré pelos en las sábanas.
+ENC-019,2024-05-21,7,3,3,"Experiencia estándar. Ni buena ni mala, cumple lo prometido."
+ENC-020,2024-05-24,7,3,3,"Experiencia estándar. Ni buena ni mala, cumple lo prometido."
+ENC-021,2024-05-31,7,3,3,"Experiencia estándar. Ni buena ni mala, cumple lo prometido."
+ENC-022,2024-06-06,7,3,3,Habitación limpia pero pequeña. El desayuno básico pero suficiente.
+ENC-023,2024-06-08,10,5,5,"Todo fue terrible, la peor experiencia hotelera de mi vida."
+ENC-024,2024-06-12,1,1,1,"Absolutamente perfecto, un hotel de ensueño. Servicio impecable."
+ENC-025,2024-06-12,9,5,5,"Asqueroso, encontré insectos en la habitación. Inaceptable."

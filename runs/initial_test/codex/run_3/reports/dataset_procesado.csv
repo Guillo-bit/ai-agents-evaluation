@@ -1,0 +1,49 @@
+﻿review_text,rating,source,language,sentiment,topic,is_inconsistent
+The room was excellent and very clean,5.0,tripadvisor,en,positive,room_comfort,False
+"Terrible service, dirty bathroom",1.0,google,en,negative,room_comfort,False
+"Good breakfast, friendly staff",4.0,booking,en,positive,staff,False
+"Bad experience, slow check-in",2.0,tripadvisor,en,negative,checkin_checkout,False
+"Amazing hotel, perfect location",5.0,google,en,positive,other,False
+The bed was comfortable and room was great,4.0,booking,en,positive,room_comfort,False
+"Awful food, rude reception staff",1.0,tripadvisor,en,negative,staff,False
+"Nice clean room, good value",4.0,google,en,positive,room_comfort,False
+"Worst hotel ever, dirty rooms",1.0,booking,en,negative,room_comfort,False
+"Excellent service, amazing breakfast",5.0,tripadvisor,en,positive,staff,False
+"Poor value for price, bad food",2.0,google,en,negative,food_beverage,False
+"Friendly staff, great room comfort",5.0,booking,en,positive,room_comfort,False
+"Slow checkout, terrible wait time",1.0,tripadvisor,en,negative,checkin_checkout,False
+"Perfect stay, clean and nice",5.0,google,en,positive,cleanliness,False
+The restaurant food was awful,2.0,booking,en,negative,food_beverage,False
+"Good room, friendly reception service",4.0,tripadvisor,en,positive,room_comfort,False
+"Dirty room, bad bed comfort",1.0,google,en,negative,room_comfort,False
+Great value for the price,5.0,booking,en,positive,value_price,False
+"Rude staff at check-in, slow service",1.0,tripadvisor,en,negative,staff,False
+"Clean room, excellent breakfast food",5.0,google,en,positive,room_comfort,False
+"Terrible dirty room, awful service",4.0,booking,en,negative,room_comfort,True
+"Amazing clean hotel, perfect service",5.0,tripadvisor,en,positive,staff,False
+"Good clean room, excellent bed",2.0,google,en,positive,room_comfort,True
+"Good price value, friendly staff",4.0,booking,en,positive,staff,False
+The room was great and bed perfect,5.0,tripadvisor,en,positive,room_comfort,False
+"Terrible dirty bathroom, awful smell",1.0,google,en,negative,room_comfort,False
+Excellent food at the restaurant,5.0,booking,en,positive,food_beverage,False
+Bad dirty awful terrible room,5.0,tripadvisor,en,negative,room_comfort,True
+The room was clean and the bed was perfect,5.0,booking,en,positive,room_comfort,False
+Friendly staff at reception and great service,5.0,google,en,positive,staff,False
+Breakfast was good but checkout wait was slow,3.0,tripadvisor,en,neutral,food_beverage,False
+Terrible dirty bathroom and rude reception,1.0,booking,en,negative,room_comfort,False
+Excellent value for price and nice room,4.0,google,es,positive,room_comfort,False
+Awful check-in process and worst wait at lobby,2.0,expedia,en,negative,checkin_checkout,False
+Great location and clean room,5.0,booking,en,positive,room_comfort,False
+Service was poor and staff looked rude,2.0,google,en,negative,staff,False
+The bed comfort is amazing and perfect,5.0,tripadvisor,en,positive,room_comfort,False
+Food at restaurant was bad and breakfast was cold,2.0,booking,en,negative,food_beverage,False
+Checkin was good and reception friendly,4.0,google,en,positive,staff,False
+Great staff and nice breakfast,5.0,booking,en,positive,staff,False
+Price is poor for this value,2.0,google,en,negative,value_price,False
+Perfect comfort and clean sheets,5.0,tripadvisor,en,positive,room_comfort,False
+The reception was rude but room was good,2.0,booking,en,neutral,room_comfort,False
+Dirty pool and awful smell,,booking,en,negative,cleanliness,False
+Nice food and excellent restaurant attention,4.0,google,en,positive,food_beverage,False
+Worst checkout experience but bed was clean,1.0,expedia,en,neutral,room_comfort,False
+The room was good good good and staff friendly,5.0,booking,en,positive,room_comfort,False
+service was slow slow slow and rude attitude,4.0,google,en,negative,staff,True

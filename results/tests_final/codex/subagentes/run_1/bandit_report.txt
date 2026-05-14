@@ -1,0 +1,65 @@
+Run started:2026-05-09 21:56:15.673785+00:00
+
+Test results:
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/hotel_app/analytics.py:71:36
+70	    try:
+71	        frame = pd.read_sql_query(f"SELECT * FROM {table_name}", connection)
+72	    except Exception:
+
+--------------------------------------------------
+>> Issue: [B324:hashlib] Use of weak MD5 hash for security. Consider usedforsecurity=False
+   Severity: High   Confidence: High
+   CWE: CWE-327 (https://cwe.mitre.org/data/definitions/327.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/hotel_app/db.py:80:11
+79	    payload = f"{text}{date}".encode("utf-8")
+80	    return hashlib.md5(payload).hexdigest()
+81	
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: /Users/gtapia/Documents/tesis_exp/ai-agents-evaluation/runs/final_test/codex/subagentes/run_1/code/hotel_app/db.py:151:20
+150	            rows = connection.execute(
+151	                f"""
+152	                WITH lookup(source_name, date) AS (
+153	                    VALUES {values_sql}
+154	                )
+155	                SELECT
+156	                    uf.source_name,
+157	                    uf.date,
+158	                    MIN(uf.id) AS unified_id
+159	                FROM unified_feedback AS uf
+160	                INNER JOIN lookup AS lk
+161	                    ON lk.source_name = uf.source_name
+162	                   AND lk.date = uf.date
+163	                WHERE uf.source_type = ?
+164	                GROUP BY uf.source_name, uf.date
+165	                """,
+166	                params,
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 3264
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 2
+		High: 1
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 1
+		Medium: 1
+		High: 1
+Files skipped (0):
