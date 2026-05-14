@@ -47,11 +47,6 @@ Para la ejecución del pipeline, es indispensable contar con las siguientes herr
 
 En este proyecto se implementó un flujo de trabajo que automatiza la creación de software analítico. Se comparó el desempeño de Claude contra Codex, determinando que la segmentación por **Secciones** reduce drásticamente el consumo de tokens y mejora la estabilidad de la aplicación final frente a la arquitectura de **Subagentes**, la cual tiende a la redundancia y a un incremento elevado en los costos operativos.
 
----
-**Autor:** Alexis Guillermo Tapia Buenaño  
-**Director:** Daniel Riofrío, PhD.  
-**Institución:** Universidad San Francisco de Quito (USFQ)
-
 ## Metodología Experimental y Métricas
 
 La evaluación se basa en el **Confidence Score (CS)**, una métrica compuesta diseñada para este estudio que pondera cuatro dimensiones clave del software generado:
@@ -67,3 +62,39 @@ El pipeline sigue un flujo determinista:
 - **Fase de Generación:** Ejecución de 10 iteraciones por cada combinación (Agente x Estrategia).
 - **Fase de Auditoría:** Ejecución secuencial de los scripts en `/utils` para procesar los resultados de las 40 apps.
 - **Fase de Consolidación:** Generación del `master_consolidado.csv` para el análisis estadístico final.
+
+## Análisis de Hallazgos y Resultados
+
+Tras procesar las 40 ejecuciones experimentales y consolidar las métricas de observabilidad, se obtuvieron los siguientes resultados clave:
+
+### Comparativa de Desempeño (Confidence Score)
+El análisis estadístico demuestra una estabilidad superior en la estrategia de **Secciones**, especialmente al utilizar modelos de alta capacidad:
+
+| Agente | Estrategia | CS (Media) | CS (Mín/Máx) | Costo Promedio (USD) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Claude Opus 4.6** | **Secciones** | **67.75** | 64.88 - 68.90 | **$14.62** |
+| Claude Opus 4.6 | Subagentes | 65.66 | 58.26 - 69.35 | $31.84 |
+| Codex | Secciones | 68.12 | 63.47 - 77.70 | $44.48 |
+| Codex | Subagentes | 62.61 | 55.40 - 68.20 | $62.15 |
+
+### Conclusiones Técnicas Principales
+1. **Eficiencia de Costos:** La arquitectura de **Subagentes** incrementó el consumo de tokens en un **117.8%** en comparación con Secciones, sin que esto se tradujera en una mejora significativa de la calidad o funcionalidad.
+2. **Resiliencia Operativa:** Claude demostró una desviación estándar mucho menor (1.17) en la estrategia de Secciones, lo que garantiza resultados predecibles para entornos de producción de software.
+3. **Puntos de Falla en Subagentes:** Se identificó que la orquestación múltiple genera una "fragmentación de contexto", donde el agente pierde la trazabilidad de las variables globales definidas en archivos previos, aumentando los errores de importación.
+
+## Visualizaciones Destacadas
+El repositorio incluye en la carpeta `/reports/images` gráficas fundamentales para la defensa:
+* **01_boxplot_cs_comparativo.png:** Visualización de la variabilidad del Confidence Score.
+* **03_dispersion_costo_calidad.png:** Relación entre el gasto de tokens y la calidad del código entregado.
+* **04_heatmap_correlacion.png:** Análisis de cómo la eficiencia y la resiliencia impactan el éxito final del software.
+
+## Consideraciones de Reproducibilidad
+- **Determinismo:** Se implementaron semillas aleatorias (`random.seed(42)`) en el SPEC para reducir la varianza, aunque la naturaleza estocástica de los LLMs puede introducir ligeros cambios en la redacción del código.
+- **Vigencia:** Los cálculos de costo reflejan los precios de API vigentes a mayo de 2026.
+
+---
+**Autor:** Alexis Guillermo Tapia Buenaño  
+**Director:** Daniel Riofrío, PhD.  
+**Institución:** Universidad San Francisco de Quito (USFQ)
+
+
